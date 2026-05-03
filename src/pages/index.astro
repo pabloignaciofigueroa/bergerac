@@ -1,0 +1,1541 @@
+---
+import "../styles/belgerac.css";
+
+const sectionMethod = {
+  tecnologica: {
+    eyebrow: "Metodología aplicada",
+    title: "Tecnología con intención, no solo con herramientas.",
+    intro: "La programación en Bergerac no parte desde el efecto visual, sino desde la pregunta útil: qué necesita resolver la marca, cómo debe navegar el usuario y qué estructura permitirá crecer sin rehacer todo después.",
+    items: [
+      {
+        title: "Arquitectura digital",
+        text: "Ordenamos rutas, secciones, componentes, contenidos y flujos antes de construir. Una web debe poder escalar, cargar rápido, ser clara y mantenerse sin volverse frágil."
+      },
+      {
+        title: "Desarrollo asistido por IA",
+        text: "Trabajamos con código, terminal, frameworks modernos y agentes especializados, pero el resultado no queda a la deriva: se prueba, se ajusta y se revisa con criterio técnico."
+      },
+      {
+        title: "Experiencia verificable",
+        text: "No basta una maqueta bonita. Revisamos interacción, responsive, estados, rendimiento, lectura, jerarquía y funcionamiento real para que el producto digital se sienta terminado."
+      }
+    ]
+  },
+  corporativa: {
+    eyebrow: "Metodología aplicada",
+    title: "Claridad, confianza y competitividad.",
+    intro: "En proyectos corporativos buscamos que la marca se entienda rápido, transmita seriedad y deje de depender de textos genéricos. La empresa debe verse vigente, coherente y preparada para competir en estándares actuales.",
+    items: [
+      {
+        title: "Diagnóstico de posicionamiento",
+        text: "Revisamos cómo se presenta la empresa frente al mercado: identidad, tono, calidad visual, servicios, argumentos comerciales, competencia y puntos de diferenciación."
+      },
+      {
+        title: "Refresh con continuidad",
+        text: "Ajustamos imagen, mensajes y estructura sin destruir la historia de la marca. El objetivo es evolucionar con naturalidad, no cambiar por cambiar."
+      },
+      {
+        title: "Comunicación comercial",
+        text: "Ordenamos servicios, llamados a la acción, textos institucionales y jerarquías para que el usuario entienda qué hace la empresa, por qué confiar y cómo avanzar."
+      }
+    ]
+  },
+  creativa: {
+    eyebrow: "Metodología aplicada",
+    title: "Impacto visual con una razón detrás.",
+    intro: "La creatividad no es ruido. Una marca expresiva necesita detener la mirada, pero también sostener un sistema: identidad, relato, imágenes, tono, piezas y presencia digital trabajando en la misma dirección.",
+    items: [
+      {
+        title: "Dirección visual",
+        text: "Definimos estética, paleta, tipografías, recursos gráficos, ritmo visual y lenguaje de imágenes para que la marca tenga una presencia reconocible."
+      },
+      {
+        title: "Exploración controlada",
+        text: "La IA nos ayuda a abrir caminos visuales y conceptuales, pero seleccionamos, corregimos y refinamos hasta que la propuesta tenga carácter y coherencia."
+      },
+      {
+        title: "Sistema, no pieza suelta",
+        text: "Pensamos cómo la identidad vive en web, redes, presentaciones, campañas, publicaciones y puntos de contacto para que el impacto no dependa de una sola imagen."
+      }
+    ]
+  },
+  deporte: {
+    eyebrow: "Metodología aplicada",
+    title: "Marcas deportivas con ritmo, pertenencia y memoria.",
+    intro: "En deporte la marca debe moverse rápido: comunicar energía, comunidad, competencia y confianza. Trabajamos para que clubes, academias y proyectos deportivos tengan una identidad útil dentro y fuera de la cancha.",
+    items: [
+      {
+        title: "Lectura de comunidad",
+        text: "Analizamos hinchas, alumnos, socios, deportistas, familias, sponsors y público digital. La marca deportiva no solo vende: convoca y representa."
+      },
+      {
+        title: "Identidad accionable",
+        text: "Diseñamos sistemas que puedan vivir en redes, indumentaria, eventos, piezas comerciales, campañas, sitio web y comunicación interna."
+      },
+      {
+        title: "Comunicación constante",
+        text: "Ordenamos mensajes para temporadas, lanzamientos, entrenamientos, captación, eventos y resultados, evitando que la marca dependa de publicaciones improvisadas."
+      }
+    ]
+  },
+  arquitectura: {
+    eyebrow: "Metodología aplicada",
+    title: "Traducir espacio, técnica y valor en una experiencia clara.",
+    intro: "La arquitectura necesita mostrar, explicar y convencer. Trabajamos para que estudios, proyectos inmobiliarios y oficinas técnicas puedan presentar su obra con precisión, atmósfera y estructura comercial.",
+    items: [
+      {
+        title: "Lectura del proyecto",
+        text: "Ordenamos obra, contexto, escala, renders, planos, memoria, equipo, ubicación y atributos diferenciales para transformar información técnica en relato comprensible."
+      },
+      {
+        title: "Sistema editorial",
+        text: "Construimos una narrativa visual sobria y potente: jerarquías, fichas, galerías, textos, módulos y recorridos que ayudan a mirar el proyecto con intención."
+      },
+      {
+        title: "Presentación comercial",
+        text: "La web o portafolio no solo exhibe. Debe ayudar a cotizar, vender, postular, presentar, documentar y abrir conversación con clientes o inversionistas."
+      }
+    ]
+  },
+  contacto: {
+    eyebrow: "Inicio del proceso",
+    title: "Empezamos por entender antes de proponer.",
+    intro: "El primer contacto no es un trámite. Es el punto donde detectamos qué existe, qué falta, qué urge, qué puede esperar y qué versión de la marca tiene más sentido construir.",
+    items: [
+      {
+        title: "Contexto",
+        text: "Necesitamos saber qué hace la marca, a quién le habla, qué problema quiere resolver y qué resultado espera conseguir."
+      },
+      {
+        title: "Alcance",
+        text: "Definimos si el proyecto requiere identidad, web, contenido, estrategia, animación, rediseño, automatización o una combinación progresiva."
+      },
+      {
+        title: "Ruta de trabajo",
+        text: "Proponemos una forma de avanzar con etapas claras: diagnóstico, dirección, desarrollo, revisión, ajustes y entrega pulida."
+      }
+    ]
+  }
+};
+---
+
+<!DOCTYPE html>
+<html lang="es" data-theme="home">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BERGERAC — Identidad, estrategia y presencia digital para marcas con presencia clara." />
+  <title>BERGERAC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&family=Inter+Tight:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+
+<!-- ╔══════════════════════════════════════════════════╗ -->
+<!-- ║  INTRO                                           ║ -->
+<!-- ╚══════════════════════════════════════════════════╝ -->
+<div id="b-intro" aria-hidden="true">
+  <div class="b-intro__lines">
+    <div class="b-intro__line b-intro__line--top"></div>
+    <div class="b-intro__line b-intro__line--bottom"></div>
+  </div>
+  <div class="b-intro__content">
+    <div class="b-intro__title" aria-label="BERGERAC">
+      {"BERGERAC".split("").map(ch => <span class="b-intro__char">{ch}</span>)}
+    </div>
+    <div class="b-intro__bar"></div>
+    <p class="b-intro__sub">
+      Identidad, estrategia y presencia digital con criterio.
+    </p>
+  </div>
+</div>
+
+<!-- Curtain para transiciones entre secciones -->
+<div id="b-curtain" aria-hidden="true"></div>
+
+<!-- ╔══════════════════════════════════════════════════╗ -->
+<!-- ║  SITE                                            ║ -->
+<!-- ╚══════════════════════════════════════════════════╝ -->
+<div id="b-site">
+
+  <!-- ── Nav ──────────────────────────────────────────── -->
+  <nav id="b-nav" role="navigation" aria-label="Navegación principal">
+    <a href="#" class="b-nav__logo" data-nav="home" aria-label="BERGERAC inicio">
+      BERGERAC
+    </a>
+
+    <ul class="b-nav__menu" role="list">
+      <li><a href="#home"         data-nav="home"         class="active">Inicio</a></li>
+      <li><a href="#tecnologica"  data-nav="tecnologica">Tecnología</a></li>
+      <li><a href="#corporativa"  data-nav="corporativa">Corporativa</a></li>
+      <li><a href="#creativa"     data-nav="creativa">Creativa</a></li>
+      <li><a href="#deporte"      data-nav="deporte">Deporte</a></li>
+      <li><a href="#arquitectura" data-nav="arquitectura">Arquitectura</a></li>
+      <li><a href="#contacto"     data-nav="contacto">Contacto</a></li>
+    </ul>
+
+    <button class="b-nav__burger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile menu overlay -->
+  <nav class="b-nav__mobile-menu" aria-label="Menú móvil">
+    <a href="#" data-nav="home">Inicio</a>
+    <a href="#" data-nav="tecnologica">Tecnología</a>
+    <a href="#" data-nav="corporativa">Corporativa</a>
+    <a href="#" data-nav="creativa">Creativa</a>
+    <a href="#" data-nav="deporte">Deporte</a>
+    <a href="#" data-nav="arquitectura">Arquitectura</a>
+    <a href="#" data-nav="contacto">Contacto</a>
+  </nav>
+
+  <!-- ── Sections container ───────────────────────────── -->
+  <main id="b-main">
+
+    <!-- ══════════════════════════════════════════════════
+         HOME / PÁGINA 0
+         ══════════════════════════════════════════════════ -->
+    <section id="home" class="b-section" aria-label="Inicio">
+      <div class="home-page">
+
+        <div class="home-hero">
+          <div class="home-hero__bg" aria-hidden="true">
+            <div class="home-hero__glow home-hero__glow--magenta"></div>
+            <div class="home-hero__glow home-hero__glow--cyan"></div>
+            <div class="home-hero__orbit home-hero__orbit--one"></div>
+            <div class="home-hero__orbit home-hero__orbit--two"></div>
+            <div class="home-hero__building"></div>
+            <div class="home-hero__floor"></div>
+          </div>
+
+          <div class="b-shell home-hero__shell">
+            <div class="home-hero__copy">
+              <span class="home-hero__tag">Estudio creativo &middot; estrat&eacute;gico &middot; adaptable</span>
+
+              <div class="home-hero__wordmark">BERGERAC</div>
+
+              <h1 class="home-hero__claim">
+                Construimos la voz, la imagen<br />
+                y la presencia digital de <em>tu marca.</em>
+              </h1>
+
+              <p class="home-hero__support">
+                No tenemos una sola piel visual. Tenemos la tuya. Estrategia,
+                identidad y dise&ntilde;o para marcas que quieren <strong>comunicar mejor
+                y llegar m&aacute;s lejos.</strong>
+              </p>
+
+              <div class="home-hero__ctas">
+                <button class="home-btn home-btn--primary" data-go="tecnologica">
+                  Ver territorios <span aria-hidden="true">-&gt;</span>
+                </button>
+                <button class="home-btn home-btn--secondary" data-go="contacto">
+                  Hablemos <span aria-hidden="true">msg</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="home-hero__showcase" data-hero-showcase aria-label="Selector visual de territorios Bergerac">
+              <div class="home-showcase__ambient" aria-hidden="true">
+                <span class="home-showcase__aura home-showcase__aura--magenta"></span>
+                <span class="home-showcase__aura home-showcase__aura--cyan"></span>
+                <span class="home-showcase__aura home-showcase__aura--violet"></span>
+                <span class="home-showcase__ray home-showcase__ray--one"></span>
+                <span class="home-showcase__ray home-showcase__ray--two"></span>
+              </div>
+              <figure class="home-showcase__frame">
+                <img
+                  class="home-showcase__image"
+                  src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=90"
+                  alt="Laptop con entorno de desarrollo y tecnolog&iacute;a web Bergerac"
+                  loading="eager"
+                  data-hero-image
+                />
+                <figcaption class="home-showcase__caption">
+                  <span data-hero-index>01</span>
+                  <strong data-hero-label>Tecnolog&iacute;a</strong>
+                </figcaption>
+              </figure>
+
+              <div class="home-showcase__thumbs" aria-label="Miniaturas de territorios">
+                <button
+                  class="home-showcase-thumb active"
+                  type="button"
+                  data-hero-thumb
+                  data-id="tecnologica"
+                  data-index="01"
+                  data-label="Tecnolog&iacute;a"
+                  data-target="tecnologica"
+                  data-image="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=90"
+                  data-alt="Laptop con entorno de desarrollo y tecnolog&iacute;a web Bergerac"
+                  style="--thumb-accent: #05a5bd;"
+                >
+                  <span class="home-showcase-thumb__media" aria-hidden="true"></span>
+                  <span class="home-showcase-thumb__label">Tecnolog&iacute;a</span>
+                  <span class="home-showcase-thumb__cta">Ver secci&oacute;n</span>
+                </button>
+                <button
+                  class="home-showcase-thumb"
+                  type="button"
+                  data-hero-thumb
+                  data-id="corporativa"
+                  data-index="02"
+                  data-label="Corporativa"
+                  data-target="corporativa"
+                  data-image="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=88"
+                  data-alt="Imagen editorial corporativa Bergerac"
+                  style="--thumb-accent: #7458ff;"
+                >
+                  <span class="home-showcase-thumb__media" aria-hidden="true"></span>
+                  <span class="home-showcase-thumb__label">Corporativa</span>
+                  <span class="home-showcase-thumb__cta">Ver secci&oacute;n</span>
+                </button>
+                <button
+                  class="home-showcase-thumb"
+                  type="button"
+                  data-hero-thumb
+                  data-id="creativa"
+                  data-index="03"
+                  data-label="Creativa"
+                  data-target="creativa"
+                  data-image="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=88"
+                  data-alt="Imagen editorial creativa Bergerac"
+                  style="--thumb-accent: #e9039f;"
+                >
+                  <span class="home-showcase-thumb__media" aria-hidden="true"></span>
+                  <span class="home-showcase-thumb__label">Creativa</span>
+                  <span class="home-showcase-thumb__cta">Ver secci&oacute;n</span>
+                </button>
+                <button
+                  class="home-showcase-thumb"
+                  type="button"
+                  data-hero-thumb
+                  data-id="deporte"
+                  data-index="04"
+                  data-label="Deporte"
+                  data-target="deporte"
+                  data-image="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=88"
+                  data-alt="Imagen editorial deportiva Bergerac"
+                  style="--thumb-accent: #c6ff00;"
+                >
+                  <span class="home-showcase-thumb__media" aria-hidden="true"></span>
+                  <span class="home-showcase-thumb__label">Deporte</span>
+                  <span class="home-showcase-thumb__cta">Ver secci&oacute;n</span>
+                </button>
+                <button
+                  class="home-showcase-thumb"
+                  type="button"
+                  data-hero-thumb
+                  data-id="arquitectura"
+                  data-index="05"
+                  data-label="Arquitectura"
+                  data-target="arquitectura"
+                  data-image="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=88"
+                  data-alt="Imagen editorial de arquitectura Bergerac"
+                  style="--thumb-accent: #d2c9b7;"
+                >
+                  <span class="home-showcase-thumb__media" aria-hidden="true"></span>
+                  <span class="home-showcase-thumb__label">Arquitectura</span>
+                  <span class="home-showcase-thumb__cta">Ver secci&oacute;n</span>
+                </button>
+              </div>
+            </div>
+
+            <p class="home-hero__scroll">&darr; Scroll para explorar</p>
+          </div>
+        </div>
+
+        <div class="home-logos">
+          <div class="b-shell home-logos__inner">
+            <p class="home-logos__label">Marcas que conf&iacute;an en nuestro trabajo</p>
+            <div class="home-logos__strip">
+              <span class="home-logo">Nike</span>
+              <span class="home-logo">Adidas</span>
+              <span class="home-logo">Samsung</span>
+              <span class="home-logo">Red Bull</span>
+              <span class="home-logo">Puma</span>
+              <span class="home-logo">Nespresso</span>
+            </div>
+          </div>
+        </div>
+
+        <section class="home-what b-shell" aria-labelledby="home-what-title">
+          <div class="home-what__header">
+            <span class="b-eyebrow">Lo que hacemos</span>
+            <h2 id="home-what-title" class="b-h2">
+              Transformamos ideas en experiencias que
+              <em class="home-what__accent">conectan</em> y
+              <em class="home-what__accent2">perduran</em>.
+            </h2>
+            <p class="b-body">
+              Combinamos estrategia, dise&ntilde;o y tecnolog&iacute;a para crear soluciones digitales
+              que comunican con claridad, generan impacto y construyen relaciones reales
+              entre marcas y personas.
+            </p>
+          </div>
+
+          <div class="home-what__services">
+            {[
+              {
+                icon: "identity",
+                title: "Identidad",
+                desc: "Marcas autenticas que expresan tu proposito y te diferencian.",
+                detail: "Definimos nombre, tono, sistema visual, recursos graficos y criterios de uso para que tu marca pueda reconocerse en cada pieza sin depender de improvisacion."
+              },
+              {
+                icon: "strategy",
+                title: "Estrategia",
+                desc: "Pensamos antes de disenar. Definimos el camino para llegar mas lejos.",
+                detail: "Ordenamos posicionamiento, publico, competencia, objetivos y mensaje central para construir una direccion clara antes de producir contenido, campanas o plataformas."
+              },
+              {
+                icon: "digital",
+                title: "Presencia digital",
+                desc: "Sitios, plataformas y sistemas que elevan tu marca al siguiente nivel.",
+                detail: "Disenamos experiencias web, landing pages, flujos, interfaces y estructuras digitales que se ven bien, cargan rapido y ayudan al usuario a avanzar."
+              },
+              {
+                icon: "comms",
+                title: "Comunicacion",
+                desc: "Mensajes que conectan, contenidos que inspiran, audiencias que responden.",
+                detail: "Creamos bajadas, relatos, campanas, piezas editoriales y contenido para que tu marca hable con claridad, ritmo y consistencia en todos sus canales."
+              },
+              {
+                icon: "growth",
+                title: "Crecimiento",
+                desc: "Acompanamos, medimos y optimizamos para que sigas creciendo.",
+                detail: "Revisamos resultados, ajustamos contenidos, priorizamos mejoras y convertimos la presencia de marca en un sistema vivo que aprende con cada etapa."
+              },
+            ].map((s, index) => (
+              <button class={"home-service home-service--tone-" + (index + 1)} type="button" aria-label={s.title + ": " + s.detail}>
+                <span class={"home-service__icon home-service__icon--" + s.icon} aria-hidden="true"></span>
+                <h3 class="home-service__title">{s.title}</h3>
+                <p class="home-service__desc">{s.desc}</p>
+                <span class="home-service__panel" aria-hidden="true">
+                  <span class="home-service__panel-kicker">Detalle</span>
+                  <span class="home-service__panel-copy">{s.detail}</span>
+                </span>
+              </button>
+            ))}
+          </div>
+        </section>
+
+        <div class="home-projects b-shell">
+          <div class="home-projects__header">
+            <span class="b-eyebrow">Proyectos destacados</span>
+            <button class="home-projects__all" data-go="creativa">
+              Ver todos los proyectos <span aria-hidden="true">-&gt;</span>
+            </button>
+          </div>
+
+          <div class="home-projects__grid">
+            {[
+              { cat: "Tecnologia", title: "Plataforma Fintech", go: "tecnologica", mod: "tec" },
+              { cat: "Corporativa", title: "Rebranding Institucional", go: "corporativa", mod: "corp" },
+              { cat: "Creativa", title: "Campana Nacional", go: "creativa", mod: "cre" },
+              { cat: "Deporte", title: "Tienda Online", go: "deporte", mod: "dep" },
+              { cat: "Arquitectura", title: "Sitio de Proyectos", go: "arquitectura", mod: "arq" },
+            ].map((p) => (
+              <button class={"home-project-card home-project-card--" + p.mod} data-go={p.go}>
+                <span class="home-project-card__cat">{p.cat}</span>
+                <strong>{p.title}</strong>
+                <span class="home-project-card__arrow" aria-hidden="true">-&gt;</span>
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div class="home-cta-footer">
+          <div class="b-shell home-cta-footer__inner">
+            <p class="home-cta-footer__text">
+              Hablemos de tu marca.<br />Construyamos algo extraordinario.
+            </p>
+            <div class="home-cta-footer__right">
+              <button class="home-btn home-btn--light" data-go="contacto">
+                Iniciar conversaci&oacute;n <span aria-hidden="true">&nearr;</span>
+              </button>
+              <div class="home-cta-footer__contact">
+                <span>O escr&iacute;benos</span>
+                <a href="mailto:hola@bergerac.studio">hola@bergerac.studio</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="corporativa" class="b-section" aria-label="Corporativa">
+      <div class="corp-page">
+
+        <div class="corp-hero">
+          <div class="corp-hero__light" aria-hidden="true"></div>
+
+          <div class="b-shell corp-hero__shell">
+            <div class="corp-hero__copy">
+              <span class="b-eyebrow">Territorio 01 - Corporativa</span>
+              <h1 class="corp-display">
+                La<br />
+                presencia<br />
+                digital que<br />
+                <em>su empresa<br />merece.</em>
+              </h1>
+              <p class="corp-hero__desc">
+                Construimos sistemas visuales, paginas institucionales y estrategias
+                de comunicacion para empresas que necesitan claridad, orden y un
+                diseno que inspire confianza.
+              </p>
+              <div class="corp-hero__ctas">
+                <button class="corp-btn corp-btn--solid" data-go="contacto">
+                  Solicitar propuesta <span aria-hidden="true">-&gt;</span>
+                </button>
+                <button class="corp-btn corp-btn--outline" data-go="contacto">
+                  Ver proyectos <span aria-hidden="true"></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="corp-hero__visual" aria-hidden="true">
+              <div class="corp-slab"></div>
+              <div class="corp-skyline corp-layer" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <div class="corp-office corp-layer">
+                <div class="corp-office__image"></div>
+                <div class="corp-office__glass"></div>
+                <div class="corp-office__grid"></div>
+              </div>
+              <div class="corp-board corp-layer">
+                <span class="corp-board__eyebrow">Enterprise presence</span>
+                <strong>Confianza visible para marcas de alto estandar.</strong>
+                <div class="corp-board__line"></div>
+                <div class="corp-board__metrics">
+                  <span><b>01</b> Posicionamiento</span>
+                  <span><b>02</b> Institucional</span>
+                  <span><b>03</b> Conversion</span>
+                </div>
+              </div>
+              <div class="corp-people corp-layer">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="corp-seal corp-layer">
+                <span>BRG</span>
+                <small>Corporate systems</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="corp-services b-shell">
+          <span class="b-eyebrow">Servicios</span>
+          <div class="corp-grid">
+            <button class="corp-card corp-card--navy" data-go="contacto">
+              <span class="corp-card__icon corp-card__icon--diamond" aria-hidden="true"></span>
+              <h3 class="corp-card__title">Identidad Corporativa</h3>
+              <p class="corp-card__desc">
+                Marca, isotipo, manual de uso, paleta cromatica y sistema tipografico
+                coherente con los valores de la empresa.
+              </p>
+              <span class="corp-card__arrow" aria-hidden="true">-&gt;</span>
+            </button>
+
+            <button class="corp-card corp-card--white" data-go="contacto">
+              <span class="corp-card__icon corp-card__icon--circle" aria-hidden="true"></span>
+              <h3 class="corp-card__title">Web Institucional</h3>
+              <p class="corp-card__desc">
+                Sitios modulares, rapidos y accesibles. Arquitectura de informacion
+                clara. Diseno que comunica antes de leer.
+              </p>
+              <span class="corp-card__arrow" aria-hidden="true">-&gt;</span>
+            </button>
+
+            <button class="corp-card corp-card--black" data-go="contacto">
+              <span class="corp-card__icon corp-card__icon--half" aria-hidden="true"></span>
+              <h3 class="corp-card__title">Estrategia de Contenido</h3>
+              <p class="corp-card__desc">
+                Mensajes alineados con la identidad. Tono de voz, estructura editorial
+                y jerarquia de informacion.
+              </p>
+              <span class="corp-card__arrow" aria-hidden="true">-&gt;</span>
+            </button>
+          </div>
+        </div>
+
+        <section class="corp-method b-shell" aria-labelledby="corp-method-title">
+          <div class="corp-method__copy">
+            <span class="b-eyebrow">{sectionMethod.corporativa.eyebrow}</span>
+            <h2 id="corp-method-title" class="b-h2">{sectionMethod.corporativa.title}</h2>
+            <p class="b-body">{sectionMethod.corporativa.intro}</p>
+          </div>
+          <div class="corp-method__grid">
+            {sectionMethod.corporativa.items.map((item) => (
+              <article class="corp-method__item">
+                <h3>{item.title}</h3>
+                <p>{item.text}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <div class="corp-stats b-shell">
+          <div class="corp-stat">
+            <div class="corp-stat__num" data-count="5" data-suffix="+">0+</div>
+            <div class="corp-stat__label">Anos de experiencia</div>
+          </div>
+          <div class="corp-stat">
+            <div class="corp-stat__num" data-count="40" data-suffix="+">0+</div>
+            <div class="corp-stat__label">Proyectos entregados</div>
+          </div>
+          <div class="corp-stat">
+            <div class="corp-stat__num" data-count="100" data-suffix="%">0%</div>
+            <div class="corp-stat__label">Proyectos a medida</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="arquitectura" class="b-section" aria-label="Arquitectura">
+      <div class="arq-page">
+      
+        <div class="arq-hero">
+          <div class="arq-hero__media" aria-hidden="true">
+            <div class="arq-hero__image"></div>
+            <div class="arq-hero__wash"></div>
+            <div class="arq-hero__grid"></div>
+            <div class="arq-hero__arc"></div>
+          </div>
+
+          <div class="b-shell arq-hero__shell">
+            <div class="arq-hero__copy">
+              <span class="b-eyebrow">Territorio 05 &mdash; Arquitectura</span>
+              <h1 class="arq-title">
+                El espacio<br />
+                tambi&eacute;n<br />
+                comunica.
+              </h1>
+              <p class="arq-body">
+                Portafolios digitales, sitios de proyecto y sistemas de presentaci&oacute;n
+                para estudios de arquitectura, urbanismo, constructoras y oficinas t&eacute;cnicas.
+              </p>
+              <div class="arq-actions">
+                <button class="arq-btn arq-btn--solid" data-go="contacto">
+                  Iniciar proyecto <span aria-hidden="true">&rarr;</span>
+                </button>
+                <button class="arq-btn arq-btn--outline" data-go="contacto">
+                  Ver portafolio
+                </button>
+              </div>
+            </div>
+
+            <div class="arq-hero__visual" aria-hidden="true">
+              <!-- Animated Architectural Sketch -->
+              <svg class="arq-sketch" viewBox="0 0 800 600" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square">
+                <!-- Grid / Construction Lines -->
+                <g class="arq-sketch__construction" opacity="0.2">
+                  <line x1="100" y1="0" x2="100" y2="600" />
+                  <line x1="300" y1="0" x2="300" y2="600" />
+                  <line x1="500" y1="0" x2="500" y2="600" />
+                  <line x1="700" y1="0" x2="700" y2="600" />
+                  <line x1="0" y1="150" x2="800" y2="150" />
+                  <line x1="0" y1="300" x2="800" y2="300" />
+                  <line x1="0" y1="450" x2="800" y2="450" />
+                  <line x1="-100" y1="-50" x2="900" y2="650" />
+                  <line x1="900" y1="-50" x2="-100" y2="650" />
+                </g>
+                
+                <!-- Main Building Massing (Isometric / Perspective) -->
+                <path class="arq-path" d="M150,450 L350,550 L650,400 L450,300 Z" />
+                <path class="arq-path" d="M150,450 L150,250 L350,350 L350,550" />
+                <path class="arq-path" d="M350,350 L650,200 L650,400" />
+                <path class="arq-path" d="M150,250 L450,100 L650,200" />
+                
+                <!-- Overhanging roof / details -->
+                <path class="arq-path" d="M120,240 L460,70 L680,180 L340,350 Z" />
+                <path class="arq-path" d="M340,350 L340,370" />
+                <path class="arq-path" d="M680,180 L680,200" />
+                <path class="arq-path" d="M120,240 L120,260" />
+
+                <!-- Overshoot / Draft lines -->
+                <path class="arq-path arq-path--draft" d="M100,475 L400,625" />
+                <path class="arq-path arq-path--draft" d="M600,425 L700,375" />
+                <path class="arq-path arq-path--draft" d="M100,275 L150,250" />
+                
+                <!-- Cutouts / Windows -->
+                <path class="arq-path" d="M200,350 L300,400 L300,500 L200,450 Z" />
+                <path class="arq-path" d="M400,400 L550,325 L550,250 L400,325 Z" />
+                
+                <!-- Dimensions -->
+                <path class="arq-path" d="M130,470 L330,570" />
+                <path class="arq-path" d="M120,465 L140,475" />
+                <path class="arq-path" d="M320,565 L340,575" />
+                <text x="230" y="540" fill="currentColor" stroke="none" font-family="monospace" font-size="14" transform="rotate(26, 230, 540)">32.0m</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="arq-services">
+          <div class="b-shell arq-services__grid">
+            <article class="arq-service">
+              <span class="arq-service__icon" aria-hidden="true"></span>
+              <h3>Identidad arquitect&oacute;nica</h3>
+              <p>Experiencias visuales que reflejan el car&aacute;cter, escala y visi&oacute;n de cada proyecto.</p>
+            </article>
+            <article class="arq-service">
+              <span class="arq-service__icon arq-service__icon--layers" aria-hidden="true"></span>
+              <h3>Presentaci&oacute;n de proyectos</h3>
+              <p>Sitios de proyecto que destacan cada detalle con claridad, jerarqu&iacute;a y belleza visual.</p>
+            </article>
+            <article class="arq-service">
+              <span class="arq-service__icon arq-service__icon--grid" aria-hidden="true"></span>
+              <h3>Sistemas modulares</h3>
+              <p>Plataformas flexibles y escalables que se adaptan a cada estudio y tipo de proyecto.</p>
+            </article>
+            <article class="arq-service">
+              <span class="arq-service__icon arq-service__icon--circle" aria-hidden="true"></span>
+              <h3>Soporte continuo</h3>
+              <p>Acompa&ntilde;amiento t&eacute;cnico y creativo para que tu comunicaci&oacute;n evolucione junto a tus proyectos.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="arq-projects">
+          <div class="b-shell">
+            <div class="arq-projects__header">
+              <span class="b-eyebrow">Proyectos seleccionados</span>
+              <button class="arq-projects__all" data-go="contacto">
+                Ver todos los proyectos <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+
+            <div class="arq-project-grid">
+              <article class="arq-project-card">
+                <div class="arq-project-card__image arq-project-card__image--one"></div>
+                <div class="arq-project-card__meta">
+                  <span>001</span>
+                  <div>
+                    <h3>Casa Horizonte</h3>
+                    <p>Vivienda unifamiliar &middot; Mendoza, Argentina</p>
+                  </div>
+                  <span aria-hidden="true">&nearr;</span>
+                </div>
+              </article>
+
+              <article class="arq-project-card">
+                <div class="arq-project-card__image arq-project-card__image--two"></div>
+                <div class="arq-project-card__meta">
+                  <span>002</span>
+                  <div>
+                    <h3>Edificio Atalaya</h3>
+                    <p>Residencial &middot; Rosario, Argentina</p>
+                  </div>
+                  <span aria-hidden="true">&nearr;</span>
+                </div>
+              </article>
+
+              <article class="arq-project-card">
+                <div class="arq-project-card__image arq-project-card__image--three"></div>
+                <div class="arq-project-card__meta">
+                  <span>003</span>
+                  <div>
+                    <h3>Centro C&iacute;vico</h3>
+                    <p>Institucional &middot; C&oacute;rdoba, Argentina</p>
+                  </div>
+                  <span aria-hidden="true">&nearr;</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <section class="arq-method b-shell" aria-labelledby="arq-method-title">
+          <div class="arq-method__copy">
+            <span class="b-eyebrow">{sectionMethod.arquitectura.eyebrow}</span>
+            <h2 id="arq-method-title" class="b-h2">{sectionMethod.arquitectura.title}</h2>
+            <p class="b-body">{sectionMethod.arquitectura.intro}</p>
+          </div>
+          <div class="arq-method__grid">
+            {sectionMethod.arquitectura.items.map((item) => (
+              <article class="arq-method__item">
+                <h3>{item.title}</h3>
+                <p>{item.text}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <div class="arq-footer">
+          <div class="b-shell arq-footer__inner">
+            <p>Arquitectura que conecta personas, ideas y lugares.</p>
+            <span>Dise&ntilde;o &middot; Estrategia &middot; Tecnolog&iacute;a</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="creativa" class="b-section b-section--creativa" aria-label="Territorio Creativa">
+      <div class="cre-page">
+        <div class="cre-hero">
+          <div class="cre-hero__bg" aria-hidden="true">
+            <span class="cre-glow cre-glow--pink"></span>
+            <span class="cre-glow cre-glow--cyan"></span>
+            <span class="cre-floor"></span>
+          </div>
+
+          <div class="b-shell cre-hero__shell">
+            <div class="cre-hero__copy">
+              <span class="b-eyebrow cre-eyebrow-reveal">Territorio 03 - Creativa</span>
+
+              <h1 class="cre-headline">
+                <span class="cre-word-wrap"><span class="cre-word-inner">Identidad.</span></span>
+                <span class="cre-word-wrap"><span class="cre-word-inner cre-word--accent">Expresion.</span></span>
+                <span class="cre-word-wrap"><span class="cre-word-inner">Impacto.</span></span>
+              </h1>
+
+              <p class="cre-hero-sub">
+                Disenamos marcas, contenidos y experiencias que conectan,
+                inspiran y dejan huella. Creatividad con proposito.
+              </p>
+
+              <div class="cre-hero__ctas">
+                <button class="cre-btn cre-btn--solid" type="button" data-go="contacto">
+                  Hablar de tu marca <span>&rarr;</span>
+                </button>
+                <a class="cre-btn cre-btn--outline" href="#cre-strip" aria-label="Ver trabajos creativos">
+                  Ver trabajos <span class="cre-btn__dot"></span>
+                </a>
+              </div>
+
+              <div class="cre-pillars" aria-label="Capacidades creativas">
+                <article class="cre-pillar cre-pillar--heart">
+                  <span class="cre-pillar__icon" aria-hidden="true"></span>
+                  <p>Estrategia<br />con alma</p>
+                </article>
+                <article class="cre-pillar cre-pillar--spark">
+                  <span class="cre-pillar__icon" aria-hidden="true"></span>
+                  <p>Diseno que<br />conecta</p>
+                </article>
+                <article class="cre-pillar cre-pillar--eye">
+                  <span class="cre-pillar__icon" aria-hidden="true"></span>
+                  <p>Contenidos que<br />trascienden</p>
+                </article>
+                <article class="cre-pillar cre-pillar--bolt">
+                  <span class="cre-pillar__icon" aria-hidden="true"></span>
+                  <p>Impacto que<br />se mide</p>
+                </article>
+              </div>
+            </div>
+
+            <div class="cre-hero__visual" aria-hidden="true">
+              <span class="cre-orbit cre-orbit--cyan"></span>
+              <span class="cre-orbit cre-orbit--pink"></span>
+
+              <div class="cre-laptop">
+                <div class="cre-laptop__lid">
+                  <div class="cre-laptop__screen">
+                    <span>BERGERAC / Studio</span>
+                    <strong>Ideas que se ven.<br />Marcas que se sienten.</strong>
+                    <div class="cre-laptop__cards">
+                      <i>Brand<br />Strategy</i>
+                      <i>Visual<br />System</i>
+                      <i>Content<br />Lab</i>
+                    </div>
+                  </div>
+                </div>
+                <div class="cre-laptop__base"></div>
+              </div>
+
+              <div class="cre-phone">
+                <span>Expresa<br />quien eres.</span>
+                <strong>El mundo<br />lo siente.</strong>
+                <div class="cre-phone__shots"><i></i><i></i><i></i></div>
+              </div>
+
+              <div class="cre-poster cre-poster--pattern">
+                <strong>Break<br />the<br />pattern</strong>
+              </div>
+
+              <div class="cre-poster cre-poster--future">
+                <strong>Futuro<br />creativo.</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="cre-strip-section b-shell" aria-label="Trabajos creativos">
+          <div class="cre-strip-header">
+            <span class="b-eyebrow cre-strip-label">Trabajos - arrastra para explorar &rarr;</span>
+            <div class="cre-strip-nav">
+              <button class="cre-strip-nav__btn" id="cre-prev" type="button" aria-label="Anterior">&larr;</button>
+              <button class="cre-strip-nav__btn" id="cre-next" type="button" aria-label="Siguiente">&rarr;</button>
+            </div>
+          </div>
+        </section>
+
+        <div class="cre-strip" id="cre-strip">
+          <div class="cre-strip-track" id="cre-strip-track">
+            <div class="cre-work cre-work--a">
+              <span class="cre-work__num">01</span>
+              <span class="cre-work__cat">Identidad visual</span>
+              <h3 class="cre-work__title">IDENTIDAD<br />VISUAL</h3>
+              <span class="cre-work__link" data-go="contacto">VER PROYECTO &rarr;</span>
+            </div>
+
+            <div class="cre-work cre-work--b">
+              <span class="cre-work__num">02</span>
+              <span class="cre-work__cat">Campana editorial</span>
+              <h3 class="cre-work__title">CAMPANA<br />EDITORIAL</h3>
+              <span class="cre-work__link" data-go="contacto">VER PROYECTO &rarr;</span>
+            </div>
+
+            <div class="cre-work cre-work--c">
+              <span class="cre-work__num">03</span>
+              <span class="cre-work__cat">Contenido digital</span>
+              <h3 class="cre-work__title">CONTENIDO<br />DIGITAL</h3>
+              <span class="cre-work__link" data-go="contacto">VER PROYECTO &rarr;</span>
+            </div>
+
+            <div class="cre-work cre-work--d">
+              <span class="cre-work__num">04</span>
+              <span class="cre-work__cat">Branding experiencial</span>
+              <h3 class="cre-work__title">BRANDING<br />EXPERIENCIAL</h3>
+              <span class="cre-work__link" data-go="contacto">VER PROYECTO &rarr;</span>
+            </div>
+
+            <div class="cre-work cre-work--e">
+              <span class="cre-work__num">05</span>
+              <span class="cre-work__cat">Direccion creativa</span>
+              <h3 class="cre-work__title">DIRECCION<br />CREATIVA</h3>
+              <span class="cre-work__link" data-go="contacto">VER PROYECTO &rarr;</span>
+            </div>
+          </div>
+        </div>
+
+        <section class="cre-method b-shell" aria-labelledby="cre-method-title">
+          <div class="cre-method__copy">
+            <span class="b-eyebrow">Metodo creativo</span>
+            <h2 id="cre-method-title" class="b-h2">Sistemas visuales con pulso propio.</h2>
+            <p class="b-body">
+              Ordenamos la intuicion, le damos forma a la identidad y construimos piezas que funcionan en campana,
+              contenido, producto digital y experiencia de marca.
+            </p>
+          </div>
+
+          <div class="cre-method__grid">
+            <article class="cre-method__item">
+              <span>01</span>
+              <h3>Direccion</h3>
+              <p>Definimos tono, territorio visual y decisiones de marca antes de producir.</p>
+            </article>
+            <article class="cre-method__item">
+              <span>02</span>
+              <h3>Sistema</h3>
+              <p>Convertimos el concepto en lenguaje, modulos, reglas y piezas reutilizables.</p>
+            </article>
+            <article class="cre-method__item">
+              <span>03</span>
+              <h3>Contenido</h3>
+              <p>Disenamos campanas, narrativas y formatos para canales reales de comunicacion.</p>
+            </article>
+            <article class="cre-method__item">
+              <span>04</span>
+              <h3>Evolucion</h3>
+              <p>Medimos, ajustamos y dejamos un sistema vivo para crecer sin perder identidad.</p>
+            </article>
+          </div>
+        </section>
+
+        <div class="cre-manifesto b-shell">
+          <blockquote class="cre-manifesto__quote">
+            No hacemos marcas decorativas.<br />Creamos <em>mundos</em> que se reconocen.
+          </blockquote>
+          <button class="cre-btn cre-btn--solid" type="button" data-go="contacto">
+            Empezar tu mundo <span>&rarr;</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ══════════════════════════════════════════════════
+         TECNOLOGÍA
+         ══════════════════════════════════════════════════ -->
+    <section id="tecnologica" class="b-section" aria-label="Tecnologia">
+      <div class="tec-page">
+
+        <div class="tec-hero">
+          <div class="tec-hero__bg" aria-hidden="true">
+            <div class="tec-hero__glow tec-hero__glow--blue"></div>
+            <div class="tec-hero__glow tec-hero__glow--cyan"></div>
+            <div class="tec-hero__mesh"></div>
+            <div class="tec-hero__node tec-hero__node--one"></div>
+            <div class="tec-hero__node tec-hero__node--two"></div>
+          </div>
+
+          <div class="b-shell tec-hero__shell">
+            <div class="tec-hero__copy">
+              <p class="tec-terminal">bergerac.build - digital systems</p>
+
+              <h1 class="tec-display">
+                <span>Modular.</span>
+                <span class="tec-display__accent">Escalable.</span>
+                <span>Preciso.</span>
+              </h1>
+
+              <p class="tec-hero__desc">
+                Desarrollamos productos y sistemas digitales que se adaptan,
+                crecen y se integran con tu negocio. Tecnologia pensada para generar valor real.
+              </p>
+
+              <div class="tec-hero__ctas">
+                <button class="tec-btn tec-btn--solid" data-go="contacto">
+                  Iniciar proyecto <span aria-hidden="true">-&gt;</span>
+                </button>
+                <button class="tec-btn tec-btn--outline" data-go="contacto">
+                  Ver soluciones <span aria-hidden="true"></span>
+                </button>
+              </div>
+
+              <div class="tec-stats" aria-label="Indicadores de tecnologia">
+                <div class="tec-stat">
+                  <span class="tec-stat__num">+50</span>
+                  <span class="tec-stat__label">Proyectos entregados</span>
+                </div>
+                <div class="tec-stat">
+                  <span class="tec-stat__num">98%</span>
+                  <span class="tec-stat__label">Satisfaccion de clientes</span>
+                </div>
+                <div class="tec-stat">
+                  <span class="tec-stat__num">24/7</span>
+                  <span class="tec-stat__label">Soporte y evolucion</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="tec-hero__visual" aria-hidden="true">
+              <div class="tec-orbital tec-orbital--one"></div>
+              <div class="tec-orbital tec-orbital--two"></div>
+              <div class="tec-scanline"></div>
+              <div class="tec-cube tec-cube--one"></div>
+              <div class="tec-cube tec-cube--two"></div>
+              <div class="tec-cube tec-cube--three"></div>
+
+              <div class="tec-laptop tec-layer">
+                <div class="tec-laptop__screen">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+                <div class="tec-laptop__base"></div>
+              </div>
+
+              <div class="tec-dashboard tec-layer">
+                <span class="tec-dashboard__title">Dashboard</span>
+                <div class="tec-dashboard__metric">
+                  <small>Usuarios activos</small>
+                  <strong>1.248</strong>
+                </div>
+                <div class="tec-dashboard__metric">
+                  <small>Transacciones</small>
+                  <strong>8.642</strong>
+                </div>
+              </div>
+
+              <div class="tec-product-card tec-product-card--one tec-layer">
+                <span>UX System</span>
+                <strong>+42%</strong>
+                <small>Conversion lift</small>
+              </div>
+
+              <div class="tec-product-card tec-product-card--two tec-layer">
+                <span>AI assisted</span>
+                <strong>0.8s</strong>
+                <small>Interaction response</small>
+              </div>
+
+              <div class="tec-phone tec-layer">
+                <span>Performance</span>
+                <strong>96</strong>
+                <small>Sistema operativo</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tec-modules b-shell">
+          <span class="b-eyebrow">Territorio 04 - Tecnologica</span>
+          <div class="tec-grid">
+            <button class="tec-module tec-module--web" data-go="contacto">
+              <span class="tec-module__icon tec-module__icon--web" aria-hidden="true"></span>
+              <span class="tec-module__tag">01 / WEB</span>
+              <h3 class="tec-module__title">Desarrollo Web</h3>
+              <p class="tec-module__desc">
+                Sitios y aplicaciones web con arquitectura moderna, rendimiento optimo y experiencia de usuario cuidada.
+              </p>
+              <span class="tec-module__arrow" aria-hidden="true">-&gt;</span>
+            </button>
+
+            <button class="tec-module tec-module--app" data-go="contacto">
+              <span class="tec-module__icon tec-module__icon--app" aria-hidden="true"></span>
+              <span class="tec-module__tag">02 / APP</span>
+              <h3 class="tec-module__title">Diseno de Producto</h3>
+              <p class="tec-module__desc">
+                Interfaces digitales claras, usables y escalables. UX/UI desde la investigacion hasta el prototipo.
+              </p>
+              <span class="tec-module__arrow" aria-hidden="true">-&gt;</span>
+            </button>
+
+            <button class="tec-module tec-module--sys" data-go="contacto">
+              <span class="tec-module__icon tec-module__icon--sys" aria-hidden="true"></span>
+              <span class="tec-module__tag">03 / SYS</span>
+              <h3 class="tec-module__title">Sistemas Digitales</h3>
+              <p class="tec-module__desc">
+                Automatizaciones, integraciones, CMS a medida y plataformas que funcionan sin friccion.
+              </p>
+              <span class="tec-module__arrow" aria-hidden="true">-&gt;</span>
+            </button>
+          </div>
+        </div>
+
+        <section class="tec-method b-shell" aria-labelledby="tec-method-title">
+          <div class="tec-method__copy">
+            <span class="b-eyebrow">{sectionMethod.tecnologica.eyebrow}</span>
+            <h2 id="tec-method-title" class="b-h2">{sectionMethod.tecnologica.title}</h2>
+            <p class="b-body">{sectionMethod.tecnologica.intro}</p>
+          </div>
+          <div class="tec-method__grid">
+            {sectionMethod.tecnologica.items.map((item) => (
+              <article class="tec-method__item">
+                <h3>{item.title}</h3>
+                <p>{item.text}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <div class="tec-stack b-shell">
+          <span class="b-eyebrow">Stack de trabajo</span>
+          <div class="tec-stack__list">
+            {["Astro", "React", "TypeScript", "GSAP", "Figma",
+              "Node.js", "Vite", "Tailwind", "Supabase", "Vercel",
+              "Prisma", "GitHub Actions"].map((tag) => (
+              <span class="tec-badge">{tag}</span>
+            ))}
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="deporte" class="b-section" aria-label="Deporte">
+
+      <!-- ── Ticker estadio ─────────────────────────── -->
+      <div class="dep-ticker" aria-hidden="true">
+        <div class="dep-ticker__track">
+          <span>RENDIMIENTO</span><span class="dep-ticker__sep">·</span>
+          <span>IDENTIDAD</span><span class="dep-ticker__sep">·</span>
+          <span>RESULTADOS</span><span class="dep-ticker__sep">·</span>
+          <span>BERGERAC SPORT</span><span class="dep-ticker__sep">·</span>
+          <span>COMUNIDAD</span><span class="dep-ticker__sep">·</span>
+          <span>COMPETENCIA</span><span class="dep-ticker__sep">·</span>
+          <span>MARCA GANADORA</span><span class="dep-ticker__sep">·</span>
+          <span>RENDIMIENTO</span><span class="dep-ticker__sep">·</span>
+          <span>IDENTIDAD</span><span class="dep-ticker__sep">·</span>
+          <span>RESULTADOS</span><span class="dep-ticker__sep">·</span>
+          <span>BERGERAC SPORT</span><span class="dep-ticker__sep">·</span>
+          <span>COMUNIDAD</span><span class="dep-ticker__sep">·</span>
+          <span>COMPETENCIA</span><span class="dep-ticker__sep">·</span>
+          <span>MARCA GANADORA</span><span class="dep-ticker__sep">·</span>
+        </div>
+      </div>
+
+      <!-- ── Hero 2 columnas ─────────────────────────── -->
+      <div class="dep-hero">
+
+        <!-- Fondo: cubre todo el hero (igual que otras secciones) -->
+        <div class="dep-visual" aria-hidden="true">
+          <div class="dep-visual__glow"></div>
+          <div class="dep-visual__rings">
+            <div class="dep-ring dep-ring--one"></div>
+            <div class="dep-ring dep-ring--two"></div>
+            <div class="dep-ring dep-ring--three"></div>
+          </div>
+          <div class="dep-visual__diag"></div>
+          <div class="dep-visual__bolt"></div>
+          <div class="dep-visual__number" aria-hidden="true">04</div>
+
+          <!-- Métricas flotantes -->
+          <div class="dep-metrics">
+            <div class="dep-metric">
+              <div class="dep-metric__head">
+                <span class="dep-metric__icon">⚡</span>
+                <span class="dep-metric__label-top">Más enfoque</span>
+              </div>
+              <span class="dep-metric__num">92%</span>
+              <span class="dep-metric__label-bot">Rendimiento</span>
+              <div class="dep-metric__bar"><div class="dep-metric__fill" data-fill="92"></div></div>
+            </div>
+            <div class="dep-metric">
+              <div class="dep-metric__head">
+                <span class="dep-metric__icon">◉</span>
+                <span class="dep-metric__label-top">Más energía</span>
+              </div>
+              <span class="dep-metric__num">87%</span>
+              <span class="dep-metric__label-bot">Consistencia</span>
+              <div class="dep-metric__bar"><div class="dep-metric__fill" data-fill="87"></div></div>
+            </div>
+            <div class="dep-metric">
+              <div class="dep-metric__head">
+                <span class="dep-metric__icon">◎</span>
+                <span class="dep-metric__label-top">Más disciplina</span>
+              </div>
+              <span class="dep-metric__num">100%</span>
+              <span class="dep-metric__label-bot">Resultados</span>
+              <div class="dep-metric__bar"><div class="dep-metric__fill" data-fill="100"></div></div>
+            </div>
+          </div>
+
+          <!-- Tagline esquinas -->
+          <div class="dep-visual__tagline">
+            WORK HARD.<br/><span class="dep-tagline--accent">PLAY HARD.</span>
+          </div>
+        </div>
+
+        <!-- Contenido: encima del fondo -->
+        <div class="b-shell dep-hero__shell">
+          <div class="dep-hero__left">
+            <span class="b-eyebrow dep-eyebrow">Territorio 04 — Deporte</span>
+            <h1 class="dep-display">
+              <span class="dep-display__line">Rendimiento.</span>
+              <span class="dep-display__line dep-display__line--accent">Identidad.</span>
+              <span class="dep-display__line">Resultados.</span>
+            </h1>
+            <p class="dep-sub">
+              Ayudamos a marcas deportivas y fitness a construir presencia,
+              comunicar propósito y motivar a tu audiencia. Estrategia, diseño
+              y tecnología que impulsan tu marca hacia el siguiente nivel.
+            </p>
+            <div class="dep-hero__ctas">
+              <button class="dep-btn--solid" data-go="contacto">Hablemos de tu proyecto <span aria-hidden="true">→</span></button>
+              <button class="dep-btn--outline" data-go="contacto">Ver casos de éxito <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ── Scoreboard ────────────────────────────────── -->
+      <div class="dep-scoreboard">
+        <div class="b-shell dep-scoreboard__inner">
+          <div class="dep-score">
+            <div class="dep-score__num" data-count="30" data-suffix="+">0+</div>
+            <div class="dep-score__label">Marcas deportivas</div>
+          </div>
+          <div class="dep-score dep-score--center">
+            <div class="dep-score__brand">BERGERAC</div>
+            <div class="dep-score__sport-label">SPORT</div>
+          </div>
+          <div class="dep-score">
+            <div class="dep-score__num" data-count="98" data-suffix="%">0%</div>
+            <div class="dep-score__label">Satisfacción de clientes</div>
+          </div>
+          <div class="dep-score">
+            <div class="dep-score__num" data-count="5" data-suffix="x">0x</div>
+            <div class="dep-score__label">Más alcance de marca</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="b-shell">
+
+        <!-- ── Cards de beneficio ────────────────────── -->
+        <div class="dep-cards">
+          <span class="b-eyebrow">Lo que tu marca puede lograr con nosotros</span>
+          <div class="dep-cards__grid">
+
+            <div class="dep-card">
+              <div class="dep-card__visual dep-card__visual--1">
+                <div class="dep-card__num">01</div>
+                <div class="dep-card__badge">◎</div>
+              </div>
+              <div class="dep-card__body">
+                <h3 class="dep-card__title">Identidad<br/>de marca</h3>
+                <p class="dep-card__desc">
+                  Construimos marcas deportivas sólidas, auténticas y memorables
+                  que conectan con tu propósito y se diferencian en el mercado.
+                </p>
+                <span class="dep-card__arrow">→</span>
+              </div>
+            </div>
+
+            <div class="dep-card">
+              <div class="dep-card__visual dep-card__visual--2">
+                <div class="dep-card__num">02</div>
+                <div class="dep-card__badge">⚡</div>
+              </div>
+              <div class="dep-card__body">
+                <h3 class="dep-card__title">Comunicación<br/>que motiva</h3>
+                <p class="dep-card__desc">
+                  Estrategias y contenidos que inspiran, generan comunidad
+                  y activan a tu audiencia en cada punto de contacto.
+                </p>
+                <span class="dep-card__arrow">→</span>
+              </div>
+            </div>
+
+            <div class="dep-card">
+              <div class="dep-card__visual dep-card__visual--3">
+                <div class="dep-card__num">03</div>
+                <div class="dep-card__badge">◉</div>
+              </div>
+              <div class="dep-card__body">
+                <h3 class="dep-card__title">Presencia<br/>que vende</h3>
+                <p class="dep-card__desc">
+                  Diseño, experiencias digitales y merchandising que elevan
+                  tu marca y convierten interés en lealtad y resultados.
+                </p>
+                <span class="dep-card__arrow">→</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- ── Logos marcas deportivas ────────────────── -->
+        <div class="dep-logos">
+          <p class="dep-logos__label">Marcas que confían en nosotros</p>
+          <div class="dep-logos__strip">
+            <span class="dep-logo">Adidas</span>
+            <span class="dep-logo">Puma</span>
+            <span class="dep-logo">New Balance</span>
+            <span class="dep-logo">Nike</span>
+            <span class="dep-logo">Under Armour</span>
+            <span class="dep-logo">Reebok</span>
+          </div>
+        </div>
+
+        <!-- ── Metodología ────────────────────────────── -->
+        <section class="territory-method b-pad" aria-labelledby="dep-method-title">
+          <div class="territory-method__copy">
+            <span class="b-eyebrow">{sectionMethod.deporte.eyebrow}</span>
+            <h2 id="dep-method-title" class="b-h2">{sectionMethod.deporte.title}</h2>
+            <p class="b-body">{sectionMethod.deporte.intro}</p>
+          </div>
+          <div class="territory-method__grid">
+            {sectionMethod.deporte.items.map((item) => (
+              <article class="territory-method__item">
+                <h3>{item.title}</h3>
+                <p>{item.text}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════
+         CONTACTO
+         ══════════════════════════════════════════════════ -->
+    <section id="contacto" class="b-section" aria-label="Contacto">
+      <div class="con-page">
+        <div class="con-hero">
+          <div class="con-hero__bg" aria-hidden="true">
+            <div class="con-hero__image"></div>
+            <div class="con-hero__glow con-hero__glow--magenta"></div>
+            <div class="con-hero__glow con-hero__glow--cyan"></div>
+            <div class="con-hero__slash con-hero__slash--one"></div>
+            <div class="con-hero__slash con-hero__slash--two"></div>
+            <div class="con-hero__dots"></div>
+          </div>
+
+          <div class="b-shell con-hero__shell">
+            <div class="con-hero__copy">
+              <span class="b-eyebrow">Territorio 06 &mdash; Contacto</span>
+              <h1 class="con-title">
+                Hablemos<br />
+                de <span>tu</span><br />
+                <strong>proyecto.</strong>
+              </h1>
+              <p class="con-sub">
+                Cu&eacute;ntanos qu&eacute; necesitas. BERGERAC trabaja contigo desde el primer
+                borrador, sin plantillas, sin atajos. Solo trabajo real adaptado a tu mundo.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="b-shell con-card-wrap">
+          <div class="con-card">
+            <form class="con-form" novalidate>
+              <div class="con-field">
+                <label for="con-name">Nombre o empresa</label>
+                <div class="con-input-wrap">
+                  <input type="text" id="con-name" name="name" placeholder="Tu nombre o el de tu empresa" autocomplete="name" />
+                  <span aria-hidden="true">user</span>
+                </div>
+              </div>
+
+              <div class="con-field">
+                <label for="con-email">Email</label>
+                <div class="con-input-wrap">
+                  <input type="email" id="con-email" name="email" placeholder="tu@email.com" autocomplete="email" />
+                  <span aria-hidden="true">mail</span>
+                </div>
+              </div>
+
+              <div class="con-field">
+                <label for="con-type">Tipo de proyecto</label>
+                <div class="con-input-wrap">
+                  <select id="con-type" name="type">
+                    <option value="">Selecciona una opci&oacute;n</option>
+                    <option value="tecnologica">Tecnolog&iacute;a</option>
+                    <option value="corporativa">Corporativa</option>
+                    <option value="creativa">Creativa</option>
+                    <option value="deporte">Deporte</option>
+                    <option value="arquitectura">Arquitectura</option>
+                    <option value="diagnostico">Diagn&oacute;stico de marca</option>
+                    <option value="otro">Otro</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="con-field">
+                <label for="con-message">Tu proyecto</label>
+                <textarea id="con-message" name="message" placeholder="Cu&eacute;ntanos brevemente qu&eacute; necesitas..."></textarea>
+              </div>
+
+              <button type="submit" class="con-submit">
+                Enviar mensaje <span aria-hidden="true">&rarr;</span>
+              </button>
+
+              <p class="con-privacy">
+                <span aria-hidden="true">lock</span>
+                Tu informaci&oacute;n est&aacute; protegida. No compartimos tus datos.
+              </p>
+            </form>
+
+            <div class="con-info">
+              <div class="con-info__item con-info__item--email">
+                <span class="con-info__icon" aria-hidden="true">mail</span>
+                <div>
+                  <span class="con-info__label">Email</span>
+                  <span class="con-info__value">hola@bergerac.studio</span>
+                </div>
+              </div>
+
+              <div class="con-info__item con-info__item--availability">
+                <span class="con-info__icon" aria-hidden="true">clock</span>
+                <div>
+                  <span class="con-info__label">Disponibilidad</span>
+                  <span class="con-info__value">Proyectos nuevos &mdash; abierto</span>
+                </div>
+              </div>
+
+              <div class="con-info__item con-info__item--reply">
+                <span class="con-info__icon" aria-hidden="true">bolt</span>
+                <div>
+                  <span class="con-info__label">Respuesta</span>
+                  <span class="con-info__value">En menos de 48 horas</span>
+                </div>
+              </div>
+
+              <div class="con-info__item con-info__item--mode">
+                <span class="con-info__icon" aria-hidden="true">globe</span>
+                <div>
+                  <span class="con-info__label">Modalidad</span>
+                  <span class="con-info__value">Remoto &middot; Todo el mundo</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="con-method b-shell" aria-labelledby="contact-method-title">
+          <div class="con-method__copy">
+            <span class="b-eyebrow">{sectionMethod.contacto.eyebrow}</span>
+            <h2 id="contact-method-title" class="b-h2">{sectionMethod.contacto.title}</h2>
+            <p class="b-body">{sectionMethod.contacto.intro}</p>
+          </div>
+          <div class="con-method__grid">
+            {sectionMethod.contacto.items.map((item) => (
+              <article class="con-method__item">
+                <h3>{item.title}</h3>
+                <p>{item.text}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <div class="con-closing">
+          <div class="b-shell con-closing__inner">
+            <p class="con-closing__phrase">
+              Construimos sistemas<br />
+              para que <strong>tu marca</strong><br />
+              aparezca con m&aacute;s fuerza.
+            </p>
+            <button class="con-home-btn" data-go="home">&larr; Volver al inicio</button>
+          </div>
+        </div>
+
+        <footer class="con-footer">
+          <div class="b-shell con-footer__services">
+            <article>
+              <span class="con-footer__icon">cube</span>
+              <h3>Tecnolog&iacute;a</h3>
+              <p>Plataformas y sistemas que impulsan negocios al siguiente nivel.</p>
+            </article>
+            <article>
+              <span class="con-footer__icon">building</span>
+              <h3>Corporativa</h3>
+              <p>Presencia digital para empresas, instituciones y profesionales.</p>
+            </article>
+            <article>
+              <span class="con-footer__icon">rocket</span>
+              <h3>Creativa</h3>
+              <p>Ideas que conectan y dise&ntilde;os que dejan huella.</p>
+            </article>
+            <article>
+              <span class="con-footer__icon">shoe</span>
+              <h3>Deporte</h3>
+              <p>Marcas que entrenan su imagen y comunican rendimiento.</p>
+            </article>
+            <article>
+              <span class="con-footer__icon">home</span>
+              <h3>Arquitectura</h3>
+              <p>Proyectos que cobran vida con dise&ntilde;o, claridad y experiencia digital.</p>
+            </article>
+          </div>
+
+          <div class="b-shell con-footer__bottom">
+            <span>&copy; 2026 BERGERAC.STUDIO &mdash; Todos los derechos reservados.</span>
+            <a href="mailto:hola@bergerac.studio">hola@bergerac.studio</a>
+            <div class="con-socials" aria-label="Redes sociales">
+              <a href="#" aria-label="Instagram">Ig</a>
+              <a href="#" aria-label="Behance">Be</a>
+              <a href="#" aria-label="LinkedIn">In</a>
+              <a href="#" aria-label="Dribbble">Db</a>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+  </main><!-- #b-main -->
+</div><!-- #b-site -->
+
+<!-- Custom cursor (desktop only) -->
+<div class="b-cursor" aria-hidden="true"></div>
+
+<script>
+  import "../scripts/belgerac-app.js";
+</script>
+
+</body>
+</html>

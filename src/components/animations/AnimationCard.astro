@@ -1,0 +1,68 @@
+---
+import type { GSAPAnimation } from "../../data/gsapAnimations";
+
+interface Props {
+  animation: GSAPAnimation;
+}
+
+const { animation } = Astro.props;
+
+const statusLabel: Record<string, string> = {
+  implemented: "Implementado",
+  "documented-only": "Solo documentado",
+  "requires-premium-plugin": "Requiere plugin premium",
+  "alternative-implemented": "Alternativa implementada",
+};
+
+const difficultyLabel: Record<string, string> = {
+  basic: "Básico",
+  intermediate: "Intermedio",
+  advanced: "Avanzado",
+};
+---
+
+<article class={`anim-card anim-card--${animation.status}`}>
+  <header class="anim-card__header">
+    <h3 class="anim-card__name">{animation.name}</h3>
+    <span class="anim-card__category">{animation.category}</span>
+  </header>
+
+  <p class="anim-card__description">{animation.description}</p>
+
+  <div class="anim-card__tags">
+    <span class={`tag tag--difficulty tag--${animation.difficulty}`}>
+      {difficultyLabel[animation.difficulty]}
+    </span>
+    <span class={`tag tag--status tag--${animation.status}`}>
+      {statusLabel[animation.status]}
+    </span>
+    {animation.requiresClubPlugin && (
+      <span class="tag tag--club">Club GSAP</span>
+    )}
+  </div>
+
+  {animation.gsapPlugins.length > 0 && (
+    <div class="anim-card__plugins">
+      <span class="anim-card__label">Plugins:</span>
+      <div class="anim-card__plugin-list">
+        {animation.gsapPlugins.map((plugin) => (
+          <code class="plugin-badge">{plugin}</code>
+        ))}
+      </div>
+    </div>
+  )}
+
+  <div class="anim-card__selector">
+    <span class="anim-card__label">Selector:</span>
+    <code class="selector-code">{animation.suggestedSelector}</code>
+  </div>
+
+  {animation.freeAlternative && (
+    <div class="anim-card__alternative">
+      <span class="anim-card__label">Alternativa gratuita:</span>
+      <p class="anim-card__alt-text">{animation.freeAlternative}</p>
+    </div>
+  )}
+
+  <p class="anim-card__notes">{animation.notes}</p>
+</article>

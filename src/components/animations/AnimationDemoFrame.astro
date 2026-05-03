@@ -1,0 +1,19 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+  id?: string;
+}
+
+const { title, description, id } = Astro.props;
+---
+
+<section class="demo-frame" id={id}>
+  <div class="demo-frame__header">
+    <h2 class="demo-frame__title">{title}</h2>
+    {description && <p class="demo-frame__description">{description}</p>}
+  </div>
+  <div class="demo-frame__stage">
+    <slot />
+  </div>
+</section>

@@ -1,0 +1,50 @@
+---
+interface Props {
+  title: string;
+  category: string;
+  year: string;
+  status: string;
+  description: string;
+}
+
+const { title, category, year, status, description } = Astro.props;
+---
+
+<section class="case-hero">
+  <div class="shell">
+    <div class="case-hero__meta">
+      <span class="eyebrow">{category}</span>
+      <span class="eyebrow">{year}</span>
+      <span class="eyebrow">{status}</span>
+    </div>
+    <h1 class="case-hero__title">{title}</h1>
+    <p class="case-hero__description">{description}</p>
+  </div>
+</section>
+
+<style>
+  .case-hero {
+    padding: 4rem 0 3rem;
+    border-bottom: 1px solid var(--color-line);
+  }
+
+  .case-hero__meta {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+  }
+
+  .case-hero__title {
+    font-size: clamp(2rem, 5vw, 4rem);
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.02em;
+  }
+
+  .case-hero__description {
+    font-size: 1.125rem;
+    color: var(--color-muted);
+    max-width: 60ch;
+    line-height: 1.7;
+  }
+</style>

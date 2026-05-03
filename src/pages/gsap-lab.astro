@@ -1,0 +1,359 @@
+---
+import AnimationGrid from "../components/animations/AnimationGrid.astro";
+import AnimationDemoFrame from "../components/animations/AnimationDemoFrame.astro";
+import { premiumAnimations } from "../data/gsapAnimations";
+import "../styles/gsap-lab.css";
+---
+
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Bergerac GSAP Animation Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="gsap-lab">
+
+    <!-- ── Header ──────────────────────────────────────────── -->
+    <header class="lab-header">
+      <div class="lab-header__badge">Internal Lab · No index</div>
+      <h1 class="lab-header__title">Bergerac GSAP Animation Lab</h1>
+      <p class="lab-header__subtitle">
+        Biblioteca interna de animaciones GSAP para pruebas, aprendizaje y futura integración modular en el sitio Bergerac.
+      </p>
+    </header>
+
+    <!-- ── Nav interna ─────────────────────────────────────── -->
+    <nav class="lab-nav" aria-label="Secciones del lab">
+      <ul class="lab-nav__list">
+        <li><a class="lab-nav__link" href="#grid">Base de datos</a></li>
+        <li><a class="lab-nav__link" href="#demo-scroll-trigger">ScrollTrigger</a></li>
+        <li><a class="lab-nav__link" href="#demo-horizontal">Horizontal Scroll</a></li>
+        <li><a class="lab-nav__link" href="#demo-pinned">Pinned</a></li>
+        <li><a class="lab-nav__link" href="#demo-stacked">Stacked Cards</a></li>
+        <li><a class="lab-nav__link" href="#demo-scroll-to">ScrollTo</a></li>
+        <li><a class="lab-nav__link" href="#demo-motion-path">MotionPath</a></li>
+        <li><a class="lab-nav__link" href="#demo-flip">Flip</a></li>
+        <li><a class="lab-nav__link" href="#demo-draggable">Draggable</a></li>
+        <li><a class="lab-nav__link" href="#demo-observer">Observer</a></li>
+        <li><a class="lab-nav__link" href="#demo-typewriter">Typewriter</a></li>
+        <li><a class="lab-nav__link" href="#demo-text-replace">Text Replace</a></li>
+        <li><a class="lab-nav__link" href="#demo-text-hover">Text Hover Image</a></li>
+        <li><a class="lab-nav__link" href="#demo-cursor-hover">Cursor Hover</a></li>
+        <li><a class="lab-nav__link" href="#demo-cursor-move">Cursor Move</a></li>
+        <li><a class="lab-nav__link" href="#premium">Premium / Solo documentado</a></li>
+      </ul>
+    </nav>
+
+    <!-- ── Contenido principal ─────────────────────────────── -->
+    <main class="lab-main">
+
+      <!-- 1. Grilla de 20 animaciones -->
+      <section class="lab-section" id="grid">
+        <AnimationGrid />
+      </section>
+
+      <!-- ── DEMOS IMPLEMENTADAS ──────────────────────────── -->
+
+      <!-- 2. ScrollTrigger -->
+      <AnimationDemoFrame
+        id="demo-scroll-trigger"
+        title="ScrollTrigger"
+        description="Elementos que aparecen al entrar en pantalla. Haz scroll hasta ver las cajas."
+      >
+        <div data-gsap="scroll-trigger" class="st-box">Caja 1</div>
+        <div data-gsap="scroll-trigger" class="st-box">Caja 2</div>
+        <div data-gsap="scroll-trigger" class="st-box">Caja 3</div>
+      </AnimationDemoFrame>
+
+      <!-- 3. Horizontal Scroll -->
+      <AnimationDemoFrame
+        id="demo-horizontal"
+        title="Horizontal Scrolling"
+        description="El scroll vertical mueve el contenido en horizontal. Haz scroll sobre esta sección."
+      >
+        <div data-gsap="horizontal-scroll" class="h-scroll-wrapper">
+          <div class="h-scroll-track">
+            {[1, 2, 3, 4, 5, 6].map((n) => (
+              <div class="h-scroll-card">Panel {n}</div>
+            ))}
+          </div>
+        </div>
+      </AnimationDemoFrame>
+
+      <!-- 4. Pinned Elements -->
+      <AnimationDemoFrame
+        id="demo-pinned"
+        title="Pinned Elements"
+        description="El elemento izquierdo queda fijo mientras los ítems de la derecha entran animados."
+      >
+        <div data-gsap="pinned" class="pinned-layout">
+          <div class="pinned-content">📌 Fijo</div>
+          <div class="pinned-items">
+            <div class="pinned-item">Ítem que entra desde la derecha 01</div>
+            <div class="pinned-item">Ítem que entra desde la derecha 02</div>
+            <div class="pinned-item">Ítem que entra desde la derecha 03</div>
+          </div>
+        </div>
+      </AnimationDemoFrame>
+
+      <!-- 5. Stacked Cards -->
+      <AnimationDemoFrame
+        id="demo-stacked"
+        title="Stacked Cards"
+        description="Tarjetas apiladas que se revelan en secuencia al hacer scroll."
+      >
+        <div data-gsap="stacked-cards" class="stacked-cards-stage">
+          <div class="stacked-card">Tarjeta 01 — Concepto</div>
+          <div class="stacked-card">Tarjeta 02 — Estrategia</div>
+          <div class="stacked-card">Tarjeta 03 — Diseño</div>
+          <div class="stacked-card">Tarjeta 04 — Producción</div>
+        </div>
+      </AnimationDemoFrame>
+
+      <!-- 6. ScrollTo -->
+      <AnimationDemoFrame
+        id="demo-scroll-to"
+        title="ScrollTo"
+        description="Botones que generan scroll animado hacia secciones específicas de la página."
+      >
+        <div class="scrollto-buttons">
+          <button
+            class="lab-btn"
+            data-gsap="scroll-to"
+            data-target="#grid"
+          >
+            Ir a Base de datos ↑
+          </button>
+          <button
+            class="lab-btn"
+            data-gsap="scroll-to"
+            data-target="#premium"
+          >
+            Ir a Sección Premium ↓
+          </button>
+          <button
+            class="lab-btn"
+            data-gsap="scroll-to"
+            data-target="#demo-scroll-trigger"
+          >
+            Ir a ScrollTrigger demo ↑
+          </button>
+        </div>
+      </AnimationDemoFrame>
+
+      <!-- 7. MotionPath -->
+      <AnimationDemoFrame
+        id="demo-motion-path"
+        title="MotionPath"
+        description="Un elemento que sigue la trayectoria de un path SVG en loop continuo."
+      >
+        <div class="motion-path-stage">
+          <svg
+            id="motion-path-svg"
+            viewBox="0 0 500 200"
+            style="position:absolute;top:0;left:0;width:100%;height:100%;opacity:0.15;"
+          >
+            <path
+              d="M 40 100 C 120 20, 200 180, 280 100 S 420 20, 460 100"
+              fill="none"
+              stroke="#1a1a2e"
+              stroke-width="2"
+            />
+          </svg>
+          <div data-gsap="motion-path" class="motion-dot"></div>
+        </div>
+      </AnimationDemoFrame>
+
+      <!-- 8. Flip -->
+      <AnimationDemoFrame
+        id="demo-flip"
+        title="Flip Animation"
+        description="Transición animada entre layout de grilla y layout de lista."
+      >
+        <button class="flip-toggle">Cambiar layout</button>
+        <div data-gsap="flip" class="flip-container flip-grid">
+          <div class="flip-item">A</div>
+          <div class="flip-item">B</div>
+          <div class="flip-item">C</div>
+          <div class="flip-item">D</div>
+          <div class="flip-item">E</div>
+          <div class="flip-item">F</div>
+        </div>
+      </AnimationDemoFrame>
+
+      <!-- 9. Draggable -->
+      <AnimationDemoFrame
+        id="demo-draggable"
+        title="Draggable"
+        description="Arrastra la caja dentro del área delimitada."
+      >
+        <div class="draggable-bounds">
+          <div data-gsap="draggable" class="drag-box">drag me</div>
+        </div>
+      </AnimationDemoFrame>
+
+      <!-- 10. Observer -->
+      <AnimationDemoFrame
+        id="demo-observer"
+        title="Observer"
+        description="Navega entre secciones haciendo scroll o swipe dentro del área. (3 secciones)"
+      >
+        <div data-gsap="observer" class="observer-wrap">
+          <div class="obs-section">Sección 1 — Scroll abajo</div>
+          <div class="obs-section">Sección 2 — Seguir bajando</div>
+          <div class="obs-section">Sección 3 — Scroll arriba para volver</div>
+        </div>
+        <p class="obs-hint">↑ scroll / swipe dentro del área para navegar ↓</p>
+      </AnimationDemoFrame>
+
+      <!-- 11. Typewriter -->
+      <AnimationDemoFrame
+        id="demo-typewriter"
+        title="Typewriter Effect"
+        description="Texto que aparece carácter a carácter con cursor parpadeante."
+      >
+        <p
+          class="typewriter-text"
+          data-gsap="typewriter"
+        >
+          Bergerac — Creamos marcas que duran.
+        </p>
+      </AnimationDemoFrame>
+
+      <!-- 12. Text Replace -->
+      <AnimationDemoFrame
+        id="demo-text-replace"
+        title="Text Replace"
+        description="Rotación de textos con animación de entrada/salida en bucle."
+      >
+        <div class="text-replace-stage">
+          <p class="text-replace-pre">Somos expertos en</p>
+          <span
+            class="text-replace-word"
+            data-gsap="text-replace"
+            data-texts="Branding | Estrategia | Diseño | Identidad | Comunicación"
+          >
+            Branding
+          </span>
+        </div>
+      </AnimationDemoFrame>
+
+      <!-- 13. Text Hover Image -->
+      <AnimationDemoFrame
+        id="demo-text-hover"
+        title="Text Hover Image Effect"
+        description="Pasa el cursor sobre los proyectos para ver el preview de imagen."
+      >
+        <ul class="hover-list">
+          <li
+            class="hover-list__item"
+            data-gsap="text-hover-image"
+            data-preview-src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=400&q=70"
+          >
+            Proyecto Bergerac — Identidad Visual
+          </li>
+          <li
+            class="hover-list__item"
+            data-gsap="text-hover-image"
+            data-preview-src="https://images.unsplash.com/photo-1545235617-9465d2a55698?w=400&q=70"
+          >
+            Campaña Digital — Estrategia 2024
+          </li>
+          <li
+            class="hover-list__item"
+            data-gsap="text-hover-image"
+            data-preview-src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=70"
+          >
+            Rediseño Web — Plataforma Interna
+          </li>
+        </ul>
+      </AnimationDemoFrame>
+
+      <!-- 14. Cursor Hover -->
+      <AnimationDemoFrame
+        id="demo-cursor-hover"
+        title="Cursor Hover Effect"
+        description="Cursor personalizado que cambia de tamaño al pasar sobre elementos interactivos."
+      >
+        <div class="cursor-demo-area">
+          <div data-cursor-hover>Hover aquí</div>
+          <div data-cursor-hover>Y aquí</div>
+          <div data-cursor-hover>También aquí</div>
+        </div>
+        <div class="cursor-hover-dot" data-gsap="cursor-hover"></div>
+      </AnimationDemoFrame>
+
+      <!-- 15. Cursor Move -->
+      <AnimationDemoFrame
+        id="demo-cursor-move"
+        title="Cursor Move Effect"
+        description="Cursor con lag visual que sigue el mouse con suavizado y inercia."
+      >
+        <div class="cursor-demo-area">
+          <p style="font-size:0.9rem;color:var(--lab-text-muted);">
+            Mueve el mouse por cualquier parte de la página.<br />
+            El punto azul sigue con delay.
+          </p>
+        </div>
+        <div class="cursor-move-dot" data-gsap="cursor-move"></div>
+      </AnimationDemoFrame>
+
+      <!-- ── SECCIÓN PREMIUM / SOLO DOCUMENTADO ─────────── -->
+      <section class="lab-section" id="premium">
+        <h2 class="anim-grid-section__title">Premium / Documented Only</h2>
+        <p class="anim-grid-section__subtitle">
+          Las siguientes animaciones requieren Club GSAP o un plugin premium y no están implementadas en esta demo.
+          Quedan documentadas con su descripción, plugin requerido y alternativa gratuita cuando existe.
+        </p>
+
+        <div class="premium-grid">
+          {premiumAnimations.map((anim) => (
+            <div class="premium-card">
+              <h3 class="premium-card__name">{anim.name}</h3>
+              <p class="premium-card__plugin">
+                Plugin: {anim.clubPluginName || anim.gsapPlugins.join(", ")}
+              </p>
+              <p class="premium-card__desc">{anim.description}</p>
+              {anim.freeAlternative && (
+                <p class="premium-card__alt">
+                  ✓ Alternativa gratuita: {anim.freeAlternative}
+                </p>
+              )}
+            </div>
+          ))}
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="lab-footer">
+      Bergerac GSAP Lab — uso interno — /gsap-lab — gsap ^3.15.0
+    </footer>
+
+    <!-- ── Scripts de animación ─────────────────────────── -->
+    <script>
+      import "../scripts/animations/scrollTriggerDemo.js";
+      import "../scripts/animations/horizontalScrollDemo.js";
+      import "../scripts/animations/pinnedElementsDemo.js";
+      import "../scripts/animations/stackedCardsDemo.js";
+      import "../scripts/animations/scrollToDemo.js";
+      import "../scripts/animations/motionPathDemo.js";
+      import "../scripts/animations/flipDemo.js";
+      import "../scripts/animations/draggableDemo.js";
+      import "../scripts/animations/observerDemo.js";
+      import "../scripts/animations/typewriterDemo.js";
+      import "../scripts/animations/textReplaceDemo.js";
+      import "../scripts/animations/textHoverImageDemo.js";
+      import "../scripts/animations/cursorHoverDemo.js";
+      import "../scripts/animations/cursorMoveDemo.js";
+    </script>
+
+  </body>
+</html>

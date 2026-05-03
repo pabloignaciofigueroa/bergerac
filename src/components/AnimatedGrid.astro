@@ -1,0 +1,39 @@
+---
+// AnimatedGrid.astro
+// Alpha placeholder para futuras grillas animadas con GSAP.
+
+interface Props {
+  items?: string[];
+  label?: string;
+}
+
+const {
+  items = ["Intro de marca", "Transición de página", "Scroll reveal", "Microinteracciones"],
+  label = "Laboratorio de movimiento"
+} = Astro.props;
+---
+
+<div class="animated-grid">
+  <p class="eyebrow">{label}</p>
+  <div class="animated-grid__blocks grid-4">
+    {items.map((item) => (
+      <div class="wireframe-block animated-grid__item">
+        <span>{item}</span>
+      </div>
+    ))}
+  </div>
+</div>
+
+<style>
+  .animated-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .animated-grid__item {
+    min-height: 120px;
+    padding: 1rem;
+    text-align: center;
+  }
+</style>

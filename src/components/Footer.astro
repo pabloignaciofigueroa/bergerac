@@ -1,0 +1,20 @@
+---
+import { navigation } from "../data/navigation.js";
+
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer" role="contentinfo">
+  <div class="site-footer__inner">
+    <p class="site-footer__brand">BERGERAC</p>
+    <p class="site-footer__tagline">Identidad, web y movimiento.</p>
+    <nav class="site-footer__nav" aria-label="Navegación secundaria">
+      {navigation.map((item) => (
+        <a href={item.href}>{item.label}</a>
+      ))}
+    </nav>
+    <p class="site-footer__meta">
+      &copy; {year} Bergerac — Etapa Alpha / Wireframe Framework Portfolio.
+    </p>
+  </div>
+</footer>

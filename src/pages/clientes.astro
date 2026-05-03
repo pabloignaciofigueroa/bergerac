@@ -1,0 +1,32 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import HeroBergerac from "../components/HeroBergerac.astro";
+import SectionBlock from "../components/SectionBlock.astro";
+import ClientCard from "../components/ClientCard.astro";
+import { clients } from "../data/clients.js";
+---
+
+<MainLayout
+  title="Clientes | Bergerac"
+  description="Casos de estudio y proyectos de identidad, web y animación."
+>
+  <HeroBergerac
+    eyebrow="Portafolio"
+    title="Clientes"
+    text="Proyectos seleccionados. Etapa Alpha — estructura base con casos ficticios."
+  />
+
+  <SectionBlock eyebrow="Casos" title="Proyectos">
+    <div class="grid-2">
+      {clients.map((c) => (
+        <ClientCard
+          title={c.title}
+          category={c.category}
+          status={c.status}
+          description={c.description}
+          href={c.href}
+        />
+      ))}
+    </div>
+  </SectionBlock>
+</MainLayout>

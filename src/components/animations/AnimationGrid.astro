@@ -1,0 +1,24 @@
+---
+import { gsapAnimations, animationCategories } from "../../data/gsapAnimations";
+import AnimationCard from "./AnimationCard.astro";
+---
+
+<section class="anim-grid-section">
+  <h2 class="anim-grid-section__title">Base de datos — 20 animaciones GSAP</h2>
+  <p class="anim-grid-section__subtitle">
+    Registro técnico completo. Las animaciones marcadas como "Implementado" tienen demo activo en esta página.
+  </p>
+
+  {animationCategories.map((category) => (
+    <div class="anim-grid-category">
+      <h3 class="anim-grid-category__title">{category}</h3>
+      <div class="anim-grid">
+        {gsapAnimations
+          .filter((a) => a.category === category)
+          .map((animation) => (
+            <AnimationCard animation={animation} />
+          ))}
+      </div>
+    </div>
+  ))}
+</section>

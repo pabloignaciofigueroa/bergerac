@@ -1,0 +1,80 @@
+---
+interface Props {
+  title: string;
+  category: string;
+  status: string;
+  description: string;
+  href: string;
+}
+
+const { title, category, status, description, href } = Astro.props;
+---
+
+<article class="card client-card">
+  <div class="client-card__meta">
+    <span class="eyebrow">{category}</span>
+    <span class="client-card__status">{status}</span>
+  </div>
+  <h3 class="client-card__title">{title}</h3>
+  <p class="client-card__description">{description}</p>
+  {href !== "#" ? (
+    <a href={href} class="client-card__link">Ver caso →</a>
+  ) : (
+    <span class="client-card__link client-card__link--disabled">Próximamente</span>
+  )}
+</article>
+
+<style>
+  .client-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .client-card__meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .client-card__status {
+    font-size: 0.7rem;
+    font-family: var(--font-mono);
+    letter-spacing: 0.08em;
+    color: var(--color-muted);
+    border: 1px solid var(--color-line);
+    padding: 0.15rem 0.5rem;
+    border-radius: 2px;
+    white-space: nowrap;
+  }
+
+  .client-card__title {
+    font-size: 1.125rem;
+  }
+
+  .client-card__description {
+    color: var(--color-muted);
+    font-size: 0.9rem;
+    line-height: 1.6;
+    max-width: none;
+  }
+
+  .client-card__link {
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-top: auto;
+    text-decoration: none;
+    color: var(--color-ink);
+  }
+
+  .client-card__link:hover {
+    text-decoration: underline;
+  }
+
+  .client-card__link--disabled {
+    color: var(--color-muted);
+    font-weight: 400;
+    cursor: default;
+  }
+</style>

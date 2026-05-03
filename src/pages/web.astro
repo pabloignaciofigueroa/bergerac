@@ -1,0 +1,88 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import HeroBergerac from "../components/HeroBergerac.astro";
+import SectionBlock from "../components/SectionBlock.astro";
+
+const techProcess = [
+  {
+    title: "Diagnóstico digital",
+    text: "Revisamos qué necesita comunicar la marca, cómo está organizada su información, qué rutas debe recorrer el usuario y dónde se pierde confianza o claridad."
+  },
+  {
+    title: "Arquitectura modular",
+    text: "Construimos la web como sistema: secciones, componentes, contenidos, llamadas a la acción y estructura preparada para crecer sin rehacer todo."
+  },
+  {
+    title: "Programación con criterio",
+    text: "Usamos frameworks modernos, terminal, agentes de IA y revisión humana para producir más rápido sin perder control técnico ni calidad final."
+  },
+  {
+    title: "Prueba e iteración",
+    text: "Verificamos responsive, navegación, lectura, estados, rendimiento y funcionamiento real. Una web no termina cuando se ve bien: termina cuando responde bien."
+  }
+];
+---
+
+<MainLayout
+  title="Tecnología | Bergerac"
+  description="Desarrollo web, sistemas digitales y productos frontend construidos con arquitectura clara."
+>
+  <HeroBergerac
+    eyebrow="Territorio 01"
+    title="Tecnología"
+    text="Desarrollamos productos digitales con estructura, intención y prueba real: páginas, portafolios, interfaces, sistemas interactivos y experiencias web preparadas para crecer."
+    primaryCta="Hablemos"
+    primaryHref="/#contacto"
+    secondaryCta="Ver inicio"
+    secondaryHref="/#tecnologica"
+  />
+
+  <SectionBlock
+    eyebrow="Metodología"
+    title="Código, diseño e inteligencia artificial bajo dirección humana"
+    text="La tecnología nos permite construir casi cualquier idea si está bien estructurada. Por eso no partimos desde plantillas: partimos desde el problema, el usuario y la lógica del producto."
+  >
+    <div class="grid-2">
+      {techProcess.map((item) => (
+        <div class="card">
+          <h4>{item.title}</h4>
+          <p style="color: var(--color-muted); font-size: 0.9rem; margin-top: 0.5rem; line-height: 1.65;">{item.text}</p>
+        </div>
+      ))}
+    </div>
+  </SectionBlock>
+
+  <SectionBlock eyebrow="Qué construimos" title="Productos digitales que deben verse bien y funcionar mejor">
+    <div class="grid-3">
+      {[
+        "Landing pages con estrategia comercial",
+        "Sitios corporativos y portafolios",
+        "Interfaces para servicios y productos",
+        "Sistemas de contenido y CMS",
+        "Experiencias interactivas con animación",
+        "Prototipos funcionales para validar ideas"
+      ].map((item) => (
+        <div class="card">
+          <h4>{item}</h4>
+        </div>
+      ))}
+    </div>
+  </SectionBlock>
+
+  <SectionBlock eyebrow="Diferencia" title="No entregamos solo una pantalla bonita">
+    <div class="grid-2">
+      <div class="card">
+        <h4>Lo visual comunica</h4>
+        <p style="color: var(--color-muted); font-size: 0.9rem; margin-top: 0.5rem;">La web debe generar interés rápido, ordenar la mirada y transmitir confianza antes de que el usuario decida irse.</p>
+      </div>
+      <div class="card">
+        <h4>Lo técnico sostiene</h4>
+        <p style="color: var(--color-muted); font-size: 0.9rem; margin-top: 0.5rem;">El código debe ser modular, verificable y preparado para iterar: diseño, contenido y desarrollo avanzan juntos.</p>
+      </div>
+    </div>
+  </SectionBlock>
+
+  <SectionBlock eyebrow="Contacto" title="¿Necesitas una página que funcione como sistema?">
+    <a href="/#contacto" class="btn btn-primary">Hablemos</a>
+  </SectionBlock>
+</MainLayout>

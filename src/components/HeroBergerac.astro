@@ -1,0 +1,44 @@
+---
+interface Props {
+  eyebrow?: string;
+  title: string;
+  text?: string;
+  primaryCta?: string;
+  primaryHref?: string;
+  secondaryCta?: string;
+  secondaryHref?: string;
+}
+
+const {
+  eyebrow,
+  title,
+  text,
+  primaryCta,
+  primaryHref = "#",
+  secondaryCta,
+  secondaryHref = "#"
+} = Astro.props;
+---
+
+<section class="hero">
+  <div class="hero__inner">
+    <div class="hero__content">
+      {eyebrow && <p class="hero__eyebrow">{eyebrow}</p>}
+      <h1 class="hero__title">{title}</h1>
+      {text && <p class="hero__text">{text}</p>}
+      {(primaryCta || secondaryCta) && (
+        <div class="hero__cta">
+          {primaryCta && (
+            <a href={primaryHref} class="btn btn-primary">{primaryCta}</a>
+          )}
+          {secondaryCta && (
+            <a href={secondaryHref} class="btn">{secondaryCta}</a>
+          )}
+        </div>
+      )}
+    </div>
+    <div class="hero__visual wireframe-block" aria-hidden="true">
+      <span>[ visual block ]</span>
+    </div>
+  </div>
+</section>

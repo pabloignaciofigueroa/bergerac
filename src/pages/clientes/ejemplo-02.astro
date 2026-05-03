@@ -1,0 +1,53 @@
+---
+import MainLayout from "../../layouts/MainLayout.astro";
+import CaseStudyHero from "../../components/CaseStudyHero.astro";
+import SectionBlock from "../../components/SectionBlock.astro";
+---
+
+<MainLayout
+  title="Ejemplo 02 | Bergerac"
+  description="Caso de estudio placeholder — estructura para futuros proyectos."
+>
+  <CaseStudyHero
+    title="Ejemplo 02"
+    category="Branding + web"
+    year="2025"
+    status="Placeholder"
+    description="Estructura base para un segundo caso de estudio. Contenido pendiente para próximas etapas."
+  />
+
+  <SectionBlock eyebrow="01" title="Problema">
+    <div class="wireframe-block" style="min-height: 160px; width: 100%;">
+      <span>[ Descripción del problema — placeholder ]</span>
+    </div>
+  </SectionBlock>
+
+  <SectionBlock eyebrow="02" title="Proceso">
+    <div class="wireframe-block" style="min-height: 200px; width: 100%;">
+      <span>[ Documentación del proceso — placeholder ]</span>
+    </div>
+  </SectionBlock>
+
+  <SectionBlock eyebrow="03" title="Solución">
+    <div class="wireframe-block" style="min-height: 200px; width: 100%;">
+      <span>[ Descripción de la solución — placeholder ]</span>
+    </div>
+  </SectionBlock>
+
+  <SectionBlock eyebrow="04" title="Galería">
+    <div class="grid-3">
+      {Array.from({ length: 3 }).map(() => (
+        <div class="wireframe-block" style="aspect-ratio: 4/3;">
+          <span>[ Imagen ]</span>
+        </div>
+      ))}
+    </div>
+  </SectionBlock>
+
+  <SectionBlock eyebrow="Siguiente paso" title="¿Tienes un proyecto?">
+    <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+      <a href="/contacto" class="btn btn-primary">Hablemos</a>
+      <a href="/clientes" class="btn">Ver más casos</a>
+    </div>
+  </SectionBlock>
+</MainLayout>

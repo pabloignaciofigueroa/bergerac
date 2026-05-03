@@ -1,0 +1,94 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import HeroBergerac from "../components/HeroBergerac.astro";
+import SectionBlock from "../components/SectionBlock.astro";
+import AnimatedGrid from "../components/AnimatedGrid.astro";
+
+const motionPrinciples = [
+  {
+    title: "Entrada con sentido",
+    text: "La animación inicial debe instalar presencia, no tapar el contenido. Funciona cuando prepara la percepción de marca y luego deja navegar."
+  },
+  {
+    title: "Guía de lectura",
+    text: "Usamos movimiento para ordenar prioridades: qué aparece primero, qué confirma confianza y qué lleva al usuario hacia una acción."
+  },
+  {
+    title: "Transiciones con contexto",
+    text: "Cada cambio de sección debe sentirse intencional. La transición no es decoración: ayuda a entender que se entra a otro territorio de la marca."
+  },
+  {
+    title: "Control y rendimiento",
+    text: "Probamos tiempos, estados, responsive y fluidez. Si una animación distrae, pesa demasiado o rompe la lectura, se corrige."
+  }
+];
+---
+
+<MainLayout
+  title="Animación | Bergerac"
+  description="Movimiento web, intros de marca, transiciones y microinteracciones con GSAP."
+>
+  <HeroBergerac
+    eyebrow="Animación de inicio"
+    title="Movimiento con criterio"
+    text="El movimiento no debe decorar la página: debe guiar la lectura, ordenar la experiencia y elevar la percepción de marca desde los primeros segundos."
+    primaryCta="Ver inicio"
+    primaryHref="/"
+    secondaryCta="Hablemos"
+    secondaryHref="/#contacto"
+  />
+
+  <SectionBlock
+    eyebrow="Metodología"
+    title="La animación también comunica posicionamiento"
+    text="En un entorno de baja tolerancia a mensajes débiles, los primeros segundos importan. Diseñamos intros, transiciones y microinteracciones para que la marca aparezca con intención, sin caer en espectáculo vacío."
+  >
+    <div class="grid-2">
+      {motionPrinciples.map((item) => (
+        <div class="card">
+          <h4>{item.title}</h4>
+          <p style="color: var(--color-muted); font-size: 0.9rem; margin-top: 0.5rem; line-height: 1.65;">{item.text}</p>
+        </div>
+      ))}
+    </div>
+  </SectionBlock>
+
+  <SectionBlock
+    eyebrow="Servicios"
+    title="Tipos de movimiento"
+    text="Cada animación tiene una función dentro del sistema: presentar, guiar, confirmar, conectar o dar respuesta a una acción."
+  >
+    <AnimatedGrid
+      items={["Intros de marca", "Transiciones de página", "Scroll reveal", "Microinteracciones", "Animación de tipografía", "Motion para portafolios"]}
+      label="Tipos de animación"
+    />
+  </SectionBlock>
+
+  <SectionBlock eyebrow="Laboratorio" title="Qué cuidamos al animar">
+    <div class="grid-3">
+      {[
+        "Que el usuario entienda dónde está",
+        "Que el contenido no quede escondido",
+        "Que el ritmo acompañe la identidad",
+        "Que el efecto funcione en mobile",
+        "Que el peso técnico sea razonable",
+        "Que la interacción conserve control"
+      ].map((item) => (
+        <div class="card"><h4>{item}</h4></div>
+      ))}
+    </div>
+  </SectionBlock>
+
+  <SectionBlock eyebrow="GSAP" title="Tecnología">
+    <div class="card" style="max-width: 560px;">
+      <h4>Animación preparada para iterar</h4>
+      <p style="color: var(--color-muted); font-size: 0.9rem; margin-top: 0.5rem;">
+        Trabajamos con timelines, stagger, transiciones, estados activos y pruebas de navegación para que el movimiento pueda crecer junto al sitio sin romper la experiencia.
+      </p>
+    </div>
+  </SectionBlock>
+
+  <SectionBlock eyebrow="Contacto" title="¿Tu proyecto necesita movimiento?">
+    <a href="/#contacto" class="btn btn-primary">Hablemos</a>
+  </SectionBlock>
+</MainLayout>

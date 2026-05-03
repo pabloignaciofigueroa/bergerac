@@ -1,0 +1,74 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import HeroBergerac from "../components/HeroBergerac.astro";
+import SectionBlock from "../components/SectionBlock.astro";
+
+const brandingProcess = [
+  {
+    title: "Diagnóstico de marca",
+    text: "Analizamos identidad actual, discurso, competencia, piezas visuales, tono, propuesta de valor y capacidad de generar confianza."
+  },
+  {
+    title: "Refresh estratégico",
+    text: "No buscamos borrar lo existente. Rescatamos la esencia que todavía sirve y la llevamos a una versión más actual, clara y competitiva."
+  },
+  {
+    title: "Dirección visual",
+    text: "Definimos logo, sistema gráfico, paleta, tipografías, imágenes y aplicaciones para que la marca tenga presencia consistente."
+  },
+  {
+    title: "Contenido y uso",
+    text: "Ordenamos mensajes, servicios, presentaciones y piezas para que la identidad no quede solo en un archivo, sino en la comunicación real."
+  }
+];
+---
+
+<MainLayout
+  title="Branding | Bergerac"
+  description="Identidad visual y sistemas de marca para proyectos con carácter."
+>
+  <HeroBergerac
+    eyebrow="Identidad"
+    title="Branding con estrategia"
+    text="Branding no es solo un logo. Es la forma en que una marca aparece, habla, convence y permanece en la memoria de las personas."
+    primaryCta="Hablemos de tu marca"
+    primaryHref="/#contacto"
+  />
+
+  <SectionBlock
+    eyebrow="Servicios"
+    title="Qué incluye"
+    text="Trabajamos cada componente del sistema visual con criterio: impacto cuando corresponde, sobriedad cuando hace falta y coherencia siempre."
+  >
+    <div class="grid-2">
+      {[
+        "Diagnóstico de marca y competencia",
+        "Rediseño o refresh de identidad",
+        "Sistema visual y dirección de arte",
+        "Paleta, tipografías y recursos gráficos",
+        "Piezas para redes, presentación o venta",
+        "Guía básica de uso y aplicación"
+      ].map((item, i) => (
+        <div class="card">
+          <span class="eyebrow">0{i + 1}</span>
+          <h3 style="margin-top: 0.5rem;">{item}</h3>
+        </div>
+      ))}
+    </div>
+  </SectionBlock>
+
+  <SectionBlock eyebrow="Proceso" title="Cómo trabajamos la identidad">
+    <div class="grid-2">
+      {brandingProcess.map((item) => (
+        <div class="card">
+          <h4>{item.title}</h4>
+          <p style="color: var(--color-muted); font-size: 0.9rem; margin-top: 0.5rem; line-height: 1.65;">{item.text}</p>
+        </div>
+      ))}
+    </div>
+  </SectionBlock>
+
+  <SectionBlock eyebrow="Contacto" title="¿Listo para definir tu identidad?">
+    <a href="/#contacto" class="btn btn-primary">Hablemos</a>
+  </SectionBlock>
+</MainLayout>

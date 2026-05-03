@@ -1,0 +1,130 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import HeroBergerac from "../components/HeroBergerac.astro";
+import SectionBlock from "../components/SectionBlock.astro";
+
+const contactSteps = [
+  {
+    title: "Qué existe hoy",
+    text: "Cuéntanos cómo está tu marca actualmente: identidad, web, redes, ventas, comunicación y qué sientes que ya no está funcionando."
+  },
+  {
+    title: "Qué necesitas lograr",
+    text: "Puede ser captar clientes, verse más profesional, ordenar servicios, lanzar un producto, renovar imagen o construir una presencia digital desde cero."
+  },
+  {
+    title: "Qué podemos priorizar",
+    text: "No todo tiene que resolverse al mismo tiempo. Definimos una ruta posible por etapas: diagnóstico, identidad, contenido, web, animación, revisión y mejora."
+  }
+];
+---
+
+<MainLayout
+  title="Contacto | Bergerac"
+  description="Hablemos de tu proyecto de identidad, tecnología, contenido o presencia digital."
+>
+  <HeroBergerac
+    eyebrow="Contacto"
+    title="Hablemos de tu marca"
+    text="El primer paso no es cotizar a ciegas: es entender qué existe, qué falta, qué urgencia tiene el proyecto y qué versión de la marca conviene construir."
+    primaryCta="Ir al formulario"
+    primaryHref="#formulario"
+    secondaryCta="Ver metodología"
+    secondaryHref="/"
+  />
+
+  <SectionBlock
+    eyebrow="Antes de proponer"
+    title="Empezamos con contexto"
+    text="Bergerac trabaja mejor cuando puede mirar la marca completa: cómo aparece, cómo habla, cómo vende, cómo se compara con su competencia y cómo puede volverse más clara, visible y competitiva."
+  >
+    <div class="grid-3">
+      {contactSteps.map((item) => (
+        <div class="card">
+          <h4>{item.title}</h4>
+          <p style="color: var(--color-muted); font-size: 0.9rem; margin-top: 0.5rem; line-height: 1.65;">{item.text}</p>
+        </div>
+      ))}
+    </div>
+  </SectionBlock>
+
+  <SectionBlock eyebrow="Formulario" title="Tu proyecto">
+    <form id="formulario" class="contact-form" action="#" method="POST" novalidate>
+      <div class="contact-form__group">
+        <label for="nombre">Nombre o empresa</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre o el de tu empresa" autocomplete="name" />
+      </div>
+      <div class="contact-form__group">
+        <label for="correo">Correo</label>
+        <input type="email" id="correo" name="correo" placeholder="tu@correo.com" autocomplete="email" />
+      </div>
+      <div class="contact-form__group">
+        <label for="tipo">Tipo de proyecto</label>
+        <select id="tipo" name="tipo">
+          <option value="">Selecciona...</option>
+          <option value="tecnologia">Tecnología / Web</option>
+          <option value="corporativa">Corporativa</option>
+          <option value="creativa">Creativa</option>
+          <option value="deporte">Deporte</option>
+          <option value="arquitectura">Arquitectura</option>
+          <option value="diagnostico">Diagnóstico de marca</option>
+          <option value="combo">Proyecto integral</option>
+        </select>
+      </div>
+      <div class="contact-form__group">
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="6" placeholder="Cuéntanos qué hace tu marca, qué necesitas resolver y qué te gustaría mejorar..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+      <p class="contact-form__note">Alpha: formulario sin backend. La estructura queda lista para conexión posterior.</p>
+    </form>
+  </SectionBlock>
+</MainLayout>
+
+<style>
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    max-width: 640px;
+  }
+
+  .contact-form__group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .contact-form__group label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+  }
+
+  .contact-form__group input,
+  .contact-form__group select,
+  .contact-form__group textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--color-line);
+    background: var(--color-surface);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 0.9375rem;
+    border-radius: 2px;
+    outline: none;
+    transition: border-color 0.2s ease;
+  }
+
+  .contact-form__group input:focus,
+  .contact-form__group select:focus,
+  .contact-form__group textarea:focus {
+    border-color: var(--color-ink);
+  }
+
+  .contact-form__note {
+    font-size: 0.75rem;
+    color: var(--color-muted);
+    font-family: var(--font-mono);
+  }
+</style>
